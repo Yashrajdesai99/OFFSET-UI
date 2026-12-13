@@ -1,6 +1,6 @@
 <div align="center">
 
-# Tessera — `[ LIVING UI MATRIX ]`
+# OFFSET UI — `[ LIVING UI MATRIX ]`
 
 **An optical-instrument UI resource library, isolated component playground, and WebGL/motion exhibition.**  
 Built with **React 19**, **TypeScript 5.7**, **Vite 6**, and **Tailwind CSS v4** — preserving authentic upstream React/TSX, CSS, and Three.js implementations alongside **73 audited sources**.
@@ -14,7 +14,7 @@ Built with **React 19**, **TypeScript 5.7**, **Vite 6**, and **Tailwind CSS v4**
 
 <br />
 
-<img src="./docs/images/tessera-hero.png" alt="Tessera Optical Glass Matrix Hero" width="100%" />
+<img src="./docs/images/tessera-hero.png" alt="OFFSET UI Optical Glass Matrix Hero" width="100%" />
 
 </div>
 
@@ -25,13 +25,13 @@ Built with **React 19**, **TypeScript 5.7**, **Vite 6**, and **Tailwind CSS v4**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/images/tessera-explorer.png" alt="Tessera Component Explorer" width="100%" />
+      <img src="./docs/images/tessera-explorer.png" alt="OFFSET UI Component Explorer" width="100%" />
       <br />
       <strong>Component Explorer (<code>[ EXPLORE ]</code>)</strong><br />
       Browse 149 interactive React, Motion, and WebGL primitives across unified categories, filter by source, framework, motion runtime, and verification status, or launch Quick Peek inspection.
     </td>
     <td width="50%" valign="top">
-      <img src="./docs/images/tessera-playground.png" alt="Tessera Interactive Playground" width="100%" />
+      <img src="./docs/images/tessera-playground.png" alt="OFFSET UI Interactive Playground" width="100%" />
       <br />
       <strong>Isolated Playground (<code>[ LIVE ] / [ CODE ]</code>)</strong><br />
       Render real upstream components inside error-bounded stages with Desktop/Tablet/Mobile viewports, Obsidian &amp; Daylight Lab themes, zoom scale, stage padding, syntax-highlighted code, CLI commands, and deterministic AI agent prompts.
@@ -39,7 +39,7 @@ Built with **React 19**, **TypeScript 5.7**, **Vite 6**, and **Tailwind CSS v4**
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/images/tessera-tokens.png" alt="Tessera Design System Tokens" width="100%" />
+      <img src="./docs/images/tessera-tokens.png" alt="OFFSET UI Design System Tokens" width="100%" />
       <br />
       <strong>Architecture &amp; Design Tokens (<code>[ DOCS ]</code>)</strong><br />
       Interactive Abyss Black (<code>#000000</code>), Obsidian Slate (<code>#0A1010</code>), Cobalt Pulse (<code>#0038FF</code>), and Daylight Lab (<code>#F2F4F7</code>) token swatches paired with SHA-256 verification tiers and agent setup workflows.
@@ -67,7 +67,7 @@ flowchart LR
   I --> R["Original Code Vault\n(registry/ & src/shaders/)"]
   I --> C["Structured Metadata\n(catalog/ & unifiedCatalog.ts)"]
   R --> P["Isolated Preview Engine\n(RealComponentPreviewEngine)"]
-  C --> E["Tessera Web App\nExplorer · Playground · Launch Kits"]
+  C --> E["OFFSET UI Web App\nExplorer · Playground · Launch Kits"]
   C --> A["Antigravity Skill\n(.agents/skills/ui-library/SKILL.md)"]
 ```
 
@@ -125,6 +125,7 @@ npm run preview
 ```text
 ├── src/
 │   ├── components/
+│   │   ├── OffsetLogo.tsx      # Animated OFFSET UI geometric mark & wordmark lockup
 │   │   ├── hero/               # 22x10 OpticalMatrixStage + 45° elbow specimen pins
 │   │   ├── unified/            # UnifiedCatalogView, UnifiedDetailView, QuickInspectModal, Launch Kits
 │   │   ├── inspo/              # 147 Motion & WebGL shader showcases (SectionInspoView)
@@ -139,7 +140,7 @@ npm run preview
 ├── docs/images/                # README showcase screenshots
 ├── apps/preview-runner/        # Standalone preview runner app
 ├── .agents/skills/ui-library/  # Coding agent skill for catalog discovery & authentic integration
-├── DESIGN.md                   # Tessera Optical design system spec
+├── DESIGN.md                   # OFFSET UI Optical design system spec
 ├── PRODUCT.md                  # Product identity & mode definitions
 └── SOURCE_INVENTORY.md         # Complete 73-source audit & Tier A–D licensing matrix
 ```
@@ -149,7 +150,7 @@ npm run preview
 <details>
 <summary><strong>Source Provenance &amp; Licensing Tiers (Tiers A–D)</strong></summary>
 
-Tessera strictly separates authentic open-source implementations from external inspiration links:
+OFFSET UI strictly separates authentic open-source implementations from external inspiration links:
 
 - **Tier A — Direct Open-Source / Registry Import (MIT)**: Verbatim `.tsx`/`.css` source code stored with SHA-256 verification and author attribution (e.g. Kokonut UI, SmoothUI, ThreeUI).
 - **Tier B — Source-Available / Free-Tier Import**: Free public items attributed cleanly without bypassing Pro tokens or paywalls.
