@@ -1,0 +1,36 @@
+{
+  "id": "smoothui--magnetic-button",
+  "slug": "magnetic-button",
+  "name": "Magnetic Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/magnetic-button",
+  "framework": "React",
+  "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Button that subtly follows the cursor with magnetic effect",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/magnetic-button/index.tsx",
+      "targetPath": "components/smoothui/magnetic-button/index.tsx",
+      "type": "registry:ui",
+      "sha256": "1670680d46a1d794b9717d0c8daeb32103c200b96714459b7e812704397c390d",
+      "bytes": 4931
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:39.334Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cult-ui--texture-button",
+  "slug": "texture-button",
+  "name": "Texture Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "nolly-studio",
+  "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/texture-button.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/texture-button.tsx",
+  "framework": "React",
+  "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Texture Button imported verbatim from https://cult-ui.com.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/texture-button/texture-button.tsx",
+      "targetPath": "apps/www/registry/default/ui/texture-button.tsx",
+      "type": "registry:component",
+      "sha256": "7307a44cf4ecc1e20d1e35df4fba2efa6d2a325963f6c5d1adc72081f7c910bf",
+      "bytes": 5824
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:06:04.021Z"
+}

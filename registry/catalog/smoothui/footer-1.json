@@ -1,0 +1,36 @@
+{
+  "id": "smoothui--footer-1",
+  "slug": "footer-1",
+  "name": "Footer 1",
+  "category": "Website Sections",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/footer-1",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/tokens.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Simple footer block with links and social icons",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/footer-1/index.tsx",
+      "targetPath": "components/smoothui/footer-1/index.tsx",
+      "type": "registry:block",
+      "sha256": "434da652f97087f9feaead1d6b5152cbbb4f33265fba031dfd4870d4b0882eb2",
+      "bytes": 14818
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:57.238Z"
+}

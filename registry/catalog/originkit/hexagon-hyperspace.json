@@ -1,0 +1,32 @@
+{
+  "id": "originkit--hexagon-hyperspace",
+  "slug": "hexagon-hyperspace",
+  "name": "Hexagon Hyperspace Tunnel",
+  "category": "Background Effects",
+  "sourceWebsite": "https://originkit.dev",
+  "sourceSlug": "originkit",
+  "author": "OriginKit",
+  "sourceUrl": "https://originkit.dev",
+  "ingestionType": "manual-import",
+  "installReference": "npx originkit add hexagon-hyperspace",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "WebGL",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "Custom OriginKit (Authorized Local)",
+  "licenseStatus": "unverified",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "WebGL shader background where nested flat-top hexagon lanes stream outward in perspective.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/originkit/hexagon-hyperspace/hexagon-hyperspace.tsx",
+      "targetPath": "src/components/originkit/hexagon-hyperspace.tsx",
+      "type": "registry:component",
+      "sha256": "851bbb1fbbf0e91b84a2b1441fe6ddb1017dfdc8a2f3f0df94a03d98bfff1b02",
+      "bytes": 33139
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:51.028Z"
+}

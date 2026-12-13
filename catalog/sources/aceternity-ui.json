@@ -1,0 +1,13 @@
+{
+  "id": "aceternity-ui",
+  "name": "Aceternity UI",
+  "website": "https://ui.aceternity.com",
+  "recordKind": "hybrid",
+  "distributionMethod": "shadcn-registry",
+  "registryUrl": "https://ui.aceternity.com/registry/{name}.json",
+  "authRequired": false,
+  "authEnvVar": "ACETERNITY_PRO_TOKEN",
+  "license": "Custom Proprietary",
+  "redistributionAllowed": false,
+  "notes": "Free registry usable in end apps; kit redistribution restricted."
+}

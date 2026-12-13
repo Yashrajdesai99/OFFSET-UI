@@ -1,0 +1,12 @@
+{
+  "id": "animata",
+  "name": "Animata",
+  "website": "https://animata.design",
+  "recordKind": "installable-component",
+  "distributionMethod": "github-repo",
+  "githubRepo": "codse/animata",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Verified MIT license."
+}

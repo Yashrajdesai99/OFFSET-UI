@@ -1,0 +1,38 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "eldoraui--svg-ripple-effect",
+  "slug": "svg-ripple-effect",
+  "name": "svg-ripple-effect",
+  "category": "UI Components",
+  "sourceId": "eldoraui",
+  "sourceWebsite": "https://www.eldoraui.site",
+  "author": "eldoraui",
+  "sourceUrl": "https://www.eldoraui.site/r/svg-ripple-effect.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add https://www.eldoraui.site/r/svg-ripple-effect.json",
+  "framework": "React",
+  "dependencies": [
+    "clsx",
+    "motion"
+  ],
+  "registryDependencies": [
+    "utils"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/eldoraui/svg-ripple-effect/svg-ripple-effect.tsx",
+      "targetPath": "registry/eldoraui/svg-ripple-effect.tsx",
+      "type": "registry:ui",
+      "sha256": "0da9fc60ddd4ff2cb98f6705e5d29919ab373ec50bd057b3955e0f03e8b1506e",
+      "bytes": 2242
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "An SVG ripple effect component.",
+  "importedAt": "2026-12-11T06:28:38.753Z"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "originkit",
+  "name": "OriginKit",
+  "website": "https://originkit.dev",
+  "recordKind": "installable-component",
+  "distributionMethod": "manual-import",
+  "authRequired": true,
+  "authEnvVar": "ORIGINKIT_API_KEY",
+  "license": "Custom OriginKit (Authorized Local)",
+  "redistributionAllowed": false,
+  "notes": "7 local authorized files preserved in workspace."
+}

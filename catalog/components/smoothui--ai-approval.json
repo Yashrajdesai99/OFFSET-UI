@@ -1,0 +1,36 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "smoothui--ai-approval",
+  "slug": "ai-approval",
+  "name": "Ai Approval",
+  "category": "Cards",
+  "sourceId": "smoothui",
+  "sourceWebsite": "https://smoothui.dev",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add https://smoothui.dev/r/ai-approval.json",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/smoothui/ai-approval/index.tsx",
+      "targetPath": "components/smoothui/ai-approval/index.tsx",
+      "type": "registry:ui",
+      "sha256": "24d9bc1ce9df5b8829daad38d31047d6929909bc1889153c22fe26ff715713c8",
+      "bytes": 5628
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Human-in-the-loop approval card where the chosen option expands to fill the card while the alternatives collapse away.",
+  "importedAt": "2026-12-11T06:28:40.803Z"
+}

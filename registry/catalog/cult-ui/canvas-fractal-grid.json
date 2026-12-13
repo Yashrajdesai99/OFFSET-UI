@@ -1,0 +1,34 @@
+{
+  "id": "cult-ui--canvas-fractal-grid",
+  "slug": "canvas-fractal-grid",
+  "name": "Canvas Fractal Grid",
+  "category": "Background Effects",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "cult-ui",
+  "sourceUrl": "https://www.cult-ui.com/r/canvas-fractal-grid.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @cult-ui/canvas-fractal-grid",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Interactive canvas-based fractal dot grid with mouse tracking and wave effects",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/canvas-fractal-grid/canvas-fractal-grid.tsx",
+      "targetPath": "registry/default/ui/canvas-fractal-grid.tsx",
+      "type": "registry:ui",
+      "sha256": "33b1a319577bb367a137f4c90166328bb6ee5b828dbccf577b021293969994fa",
+      "bytes": 40183
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:41.196Z"
+}

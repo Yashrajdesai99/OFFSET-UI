@@ -1,0 +1,36 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "kokonutui--smooth-tab",
+  "slug": "smooth-tab",
+  "name": "Smooth Tab",
+  "category": "Navigation",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/smooth-tab.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/smooth-tab",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/smooth-tab/smooth-tab.tsx",
+      "targetPath": "components/kokonutui/smooth-tab.tsx",
+      "type": "registry:component",
+      "sha256": "42365d257c119788497f0fa591876d59046b03d13db816e55da6374b1298c6bd",
+      "bytes": 21467
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Swipe Tabs",
+  "importedAt": "2026-12-11T06:28:39.818Z"
+}

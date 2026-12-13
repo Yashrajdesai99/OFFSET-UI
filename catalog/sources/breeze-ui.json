@@ -1,0 +1,13 @@
+{
+  "id": "breeze-ui",
+  "name": "Breeze UI",
+  "website": "https://www.breezeui.com",
+  "recordKind": "hybrid",
+  "distributionMethod": "private-shadcn-registry",
+  "registryUrl": "https://www.breezeui.com/r/{name}.json",
+  "authRequired": true,
+  "authEnvVar": "BREEZE_TOKEN",
+  "license": "Proprietary Commercial",
+  "redistributionAllowed": false,
+  "notes": "Requires paid BREEZE_TOKEN (bz_*). Never mirror source publicly."
+}

@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "originkit--satin-crescent-bloom",
+  "slug": "satin-crescent-bloom",
+  "name": "Satin Crescent Bloom Shader",
+  "category": "Background Effects",
+  "sourceId": "originkit",
+  "sourceWebsite": "https://originkit.dev",
+  "author": "OriginKit",
+  "sourceUrl": "https://originkit.dev",
+  "distributionMethod": "manual-import",
+  "installCommand": "npx originkit add satin-crescent-bloom",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "WebGL",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "Custom OriginKit (Authorized Local)",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/originkit/satin-crescent-bloom/satin-crescent-bloom.tsx",
+      "targetPath": "src/components/originkit/satin-crescent-bloom.tsx",
+      "type": "registry:component",
+      "sha256": "100ee0699e74e130eebfd327a5809dfdbea32cc844afbc326ca329b471182fac",
+      "bytes": 42420
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Full-frame WebGL shader of four mirrored satin crescents breathing around a dark core.",
+  "importedAt": "2026-12-11T06:28:40.695Z"
+}

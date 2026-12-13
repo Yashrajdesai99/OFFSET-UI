@@ -1,0 +1,34 @@
+{
+  "id": "kokonutui--detent-dial",
+  "slug": "detent-dial",
+  "name": "Detent Dial",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/detent-dial.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/detent-dial",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Detent Dial",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/detent-dial/detent-dial.tsx",
+      "targetPath": "components/kokonutui/detent-dial.tsx",
+      "type": "registry:component",
+      "sha256": "7cb2fb8f318049478803a310897fcb7fa9812874f4fa17b0eff744a9eafbeec0",
+      "bytes": 19866
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:39.279Z"
+}

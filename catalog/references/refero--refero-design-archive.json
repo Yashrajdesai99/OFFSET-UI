@@ -1,0 +1,18 @@
+{
+  "id": "refero--refero-design-archive",
+  "slug": "refero-design-archive",
+  "name": "Refero Design Flows",
+  "category": "Dashboard Designs",
+  "sourceId": "refero",
+  "sourceWebsite": "https://refero.design",
+  "author": "Refero",
+  "referenceUrl": "https://refero.design",
+  "externalDemoUrl": "https://refero.design",
+  "designDescription": "UI/UX design reference archive mapping real product pages and flows.",
+  "screenshotOrPreviewNote": "Real-world web app dashboards, onboarding, and user flow captures.",
+  "license": "Proprietary / Freemium",
+  "attribution": "Refero (https://refero.design)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:40.784Z"
+}

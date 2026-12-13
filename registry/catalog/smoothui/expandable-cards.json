@@ -1,0 +1,35 @@
+{
+  "id": "smoothui--expandable-cards",
+  "slug": "expandable-cards",
+  "name": "Expandable Cards",
+  "category": "Cards",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/expandable-cards",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A ExpandableCards component for SmoothUI.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/expandable-cards/index.tsx",
+      "targetPath": "components/smoothui/expandable-cards/index.tsx",
+      "type": "registry:ui",
+      "sha256": "38983c5d87f797ebff9292fd96370836cc89d692408dea1cfd4c01547fae6d56",
+      "bytes": 8568
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:38.314Z"
+}

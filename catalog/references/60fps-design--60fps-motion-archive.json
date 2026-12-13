@@ -1,0 +1,18 @@
+{
+  "id": "60fps-design--60fps-motion-archive",
+  "slug": "60fps-motion-archive",
+  "name": "60fps.design Motion Archive",
+  "category": "Motion & Transitions",
+  "sourceId": "60fps-design",
+  "sourceWebsite": "https://60fps.design",
+  "author": "60fps.design",
+  "referenceUrl": "https://60fps.design",
+  "externalDemoUrl": "https://60fps.design",
+  "designDescription": "Curated archive of high-framerate UI animations and transitions.",
+  "screenshotOrPreviewNote": "Curated motion & micro-interaction showcase (Reference Only — no source code).",
+  "license": "Proprietary Gallery",
+  "attribution": "60fps.design (https://60fps.design)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:36.927Z"
+}

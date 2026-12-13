@@ -1,0 +1,34 @@
+{
+  "id": "smoothui--features-1",
+  "slug": "features-1",
+  "name": "Features 1",
+  "category": "Cards",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/features-1",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Feature grid block with animated cards",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/features-1/index.tsx",
+      "targetPath": "components/smoothui/features-1/index.tsx",
+      "type": "registry:block",
+      "sha256": "3aadbf79c1d0f00f2b585291e1b0df3a1a34d3d4cf0e5f6556c408d0143ee4d8",
+      "bytes": 7070
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:56.781Z"
+}

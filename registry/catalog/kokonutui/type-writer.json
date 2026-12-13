@@ -1,0 +1,34 @@
+{
+  "id": "kokonutui--type-writer",
+  "slug": "type-writer",
+  "name": "Type Writer",
+  "category": "Text Animations",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/type-writer.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/type-writer",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react, CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Typewriter",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/type-writer/type-writer.tsx",
+      "targetPath": "components/kokonutui/type-writer.tsx",
+      "type": "registry:component",
+      "sha256": "419c7926a3eb163dee0fd99e5418bb84c0dcbf7afd03cd47b376e9915de8dbb4",
+      "bytes": 13141
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:36.253Z"
+}

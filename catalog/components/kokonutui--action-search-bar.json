@@ -1,0 +1,36 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "kokonutui--action-search-bar",
+  "slug": "action-search-bar",
+  "name": "Action Search Bar",
+  "category": "UI Components",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@kokonutui",
+  "sourceUrl": "https://kokonutui.com/r/action-search-bar.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/action-search-bar",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react, CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/action-search-bar/action-search-bar.tsx",
+      "targetPath": "components/kokonutui/action-search-bar.tsx",
+      "type": "registry:component",
+      "sha256": "657c92cf00dca08acce26ad44455e3b5ae1c34d30aa80c54d5fd7b927a0eb12f",
+      "bytes": 33597
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Command Palette with ⌘K, nested pages, fuzzy matching and in-row action progress",
+  "importedAt": "2026-12-11T06:28:38.883Z"
+}

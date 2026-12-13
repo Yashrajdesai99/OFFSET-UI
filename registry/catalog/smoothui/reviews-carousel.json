@@ -1,0 +1,38 @@
+{
+  "id": "smoothui--reviews-carousel",
+  "slug": "reviews-carousel",
+  "name": "Reviews Carousel",
+  "category": "UI Components",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/reviews-carousel",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/smooth-button.json",
+    "https://smoothui.dev/r/tokens.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A ReviewsCarousel component for SmoothUI.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/reviews-carousel/index.tsx",
+      "targetPath": "components/smoothui/reviews-carousel/index.tsx",
+      "type": "registry:ui",
+      "sha256": "2c046e6942dc4f4771d34ca2043b6540b8c70a094287bd23595af76a666ce615",
+      "bytes": 8194
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:40.816Z"
+}

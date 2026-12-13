@@ -1,0 +1,36 @@
+{
+  "id": "eldoraui--letter-pull-up-text",
+  "slug": "letter-pull-up-text",
+  "name": "letter-pull-up-text",
+  "category": "Text Animations",
+  "sourceWebsite": "https://eldoraui.site",
+  "sourceSlug": "eldoraui",
+  "author": "eldoraui",
+  "sourceUrl": "https://eldoraui.site/r/letter-pull-up-text.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://eldoraui.site/r/letter-pull-up-text.json",
+  "framework": "React",
+  "dependencies": [
+    "clsx",
+    "motion",
+    "react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "A letter pull up text component.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/eldoraui/letter-pull-up-text/letter-pull-up-text.tsx",
+      "targetPath": "registry/eldoraui/letter-pull-up-text.tsx",
+      "type": "registry:ui",
+      "sha256": "b122bf4d4ce6ba56654ec10a731e560ae17e919201be7316abae28c122eb2c99",
+      "bytes": 1231
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:42.821Z"
+}

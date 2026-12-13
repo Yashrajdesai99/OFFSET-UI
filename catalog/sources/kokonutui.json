@@ -1,0 +1,13 @@
+{
+  "id": "kokonutui",
+  "name": "Kokonut UI",
+  "website": "https://kokonutui.com",
+  "recordKind": "installable-component",
+  "distributionMethod": "shadcn-registry",
+  "registryUrl": "https://kokonutui.com/r/{name}.json",
+  "githubRepo": "kokonut-labs/kokonutui",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Verified MIT license and public shadcn registry."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "breeze-ui--breeze-shader-kit",
+  "slug": "breeze-shader-kit",
+  "name": "Breeze UI Components & Shaders",
+  "category": "Background Effects",
+  "sourceId": "breeze-ui",
+  "sourceWebsite": "https://www.breezeui.com",
+  "author": "Breeze UI",
+  "referenceUrl": "https://www.breezeui.com",
+  "externalDemoUrl": "https://www.breezeui.com",
+  "designDescription": "Commercial React, Tailwind CSS, and WebGL shader library distributed via private authenticated shadcn registry.",
+  "screenshotOrPreviewNote": "Commercial gated registry; visit official website for licensing.",
+  "license": "Proprietary Commercial",
+  "attribution": "Breeze UI (https://www.breezeui.com)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:37.732Z"
+}

@@ -1,0 +1,40 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "blocks",
+  "id": "smoothui--header-2",
+  "slug": "header-2",
+  "name": "Header 2",
+  "category": "Navigation",
+  "sourceId": "smoothui",
+  "sourceWebsite": "https://smoothui.dev",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @smoothui/header-2",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/smooth-button.json",
+    "https://smoothui.dev/r/shared.json",
+    "https://smoothui.dev/r/data.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/smoothui/header-2/index.tsx",
+      "targetPath": "components/smoothui/header-2/index.tsx",
+      "type": "registry:block",
+      "sha256": "284bad3ce060e6478b48838ea56b121f98996b38c8618a21fea284d04915d6c0",
+      "bytes": 12454
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Header block with gradient logo and smooth animations",
+  "importedAt": "2026-12-11T06:28:41.377Z"
+}

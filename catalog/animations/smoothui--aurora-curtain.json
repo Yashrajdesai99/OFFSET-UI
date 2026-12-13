@@ -1,0 +1,37 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "smoothui--aurora-curtain",
+  "slug": "aurora-curtain",
+  "name": "Aurora Curtain",
+  "category": "Background Effects",
+  "sourceId": "smoothui",
+  "sourceWebsite": "https://smoothui.dev",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @smoothui/aurora-curtain",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/tokens.json"
+  ],
+  "animationLibrary": "motion/react, Three.js, WebGL",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/smoothui/aurora-curtain/index.tsx",
+      "targetPath": "components/smoothui/aurora-curtain/index.tsx",
+      "type": "registry:ui",
+      "sha256": "7b1025f47f5ca7582dcedf124da6f94ff624fa418eb691aeddfd61cdb6b5ba89",
+      "bytes": 19398
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "An AuroraCurtain background component for SmoothUI.",
+  "importedAt": "2026-12-11T06:28:40.943Z"
+}

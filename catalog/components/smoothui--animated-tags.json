@@ -1,0 +1,38 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "smoothui--animated-tags",
+  "slug": "animated-tags",
+  "name": "Animated Tags",
+  "category": "UI Components",
+  "sourceId": "smoothui",
+  "sourceWebsite": "https://smoothui.dev",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @smoothui/animated-tags",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/tokens.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/smoothui/animated-tags/index.tsx",
+      "targetPath": "components/smoothui/animated-tags/index.tsx",
+      "type": "registry:ui",
+      "sha256": "f09fb7effa5eaea1c7d2c0b4c6509fe896a3de885dfef571a7cef9a87106e2bf",
+      "bytes": 4587
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A AnimatedTags component for SmoothUI.",
+  "importedAt": "2026-12-11T06:28:40.903Z"
+}

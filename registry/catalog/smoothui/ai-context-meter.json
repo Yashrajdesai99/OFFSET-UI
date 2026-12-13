@@ -1,0 +1,35 @@
+{
+  "id": "smoothui--ai-context-meter",
+  "slug": "ai-context-meter",
+  "name": "Ai Context Meter",
+  "category": "Text Animations",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://smoothui.dev/r/ai-context-meter.json",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Context window meter whose ring fills and shifts hue at the warning threshold, never changing size.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/ai-context-meter/index.tsx",
+      "targetPath": "components/smoothui/ai-context-meter/index.tsx",
+      "type": "registry:ui",
+      "sha256": "ceaf9623e9f6e2951449da90b12dbe6b625e937cecddf7f4ab141f08c210763b",
+      "bytes": 5949
+    }
+  ],
+  "ingestedAt": "2026-12-11T05:07:07.333Z"
+}

@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "kokonutui--metric-card",
+  "slug": "metric-card",
+  "name": "Metric Card",
+  "category": "Cards",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/metric-card.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/metric-card",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/metric-card/metric-card.tsx",
+      "targetPath": "components/kokonutui/metric-card.tsx",
+      "type": "registry:component",
+      "sha256": "cdd584a339ca211a9273af128a85d3f22d360b471f2ab33e7bdf4a71172430f9",
+      "bytes": 28235
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Metric Card",
+  "importedAt": "2026-12-11T06:28:39.613Z"
+}

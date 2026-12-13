@@ -1,0 +1,11 @@
+{
+  "id": "mobbin",
+  "name": "Mobbin",
+  "website": "https://mobbin.com",
+  "recordKind": "design-reference",
+  "distributionMethod": "design-gallery",
+  "authRequired": true,
+  "license": "Proprietary Design Archive",
+  "redistributionAllowed": false,
+  "notes": "Design screenshots & flows only; no component code."
+}

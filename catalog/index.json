@@ -1,0 +1,3224 @@
+{
+  "generatedAt": "2026-12-11T06:28:42.365Z",
+  "counts": {
+    "sources": 15,
+    "installables": 75,
+    "references": 19
+  },
+  "sources": [
+    {
+      "id": "21st-dev",
+      "name": "21st.dev",
+      "website": "https://21st.dev",
+      "recordKind": "hybrid",
+      "distributionMethod": "private-shadcn-registry",
+      "registryUrl": "https://21st.dev/r/{style}/{name}.json",
+      "authRequired": true,
+      "authEnvVar": "21ST_API_KEY",
+      "license": "MIT (tooling) / Per-Author Components",
+      "redistributionAllowed": false,
+      "notes": "Membership & API key required for protected registry installs."
+    },
+    {
+      "id": "aceternity-ui",
+      "name": "Aceternity UI",
+      "website": "https://ui.aceternity.com",
+      "recordKind": "hybrid",
+      "distributionMethod": "shadcn-registry",
+      "registryUrl": "https://ui.aceternity.com/registry/{name}.json",
+      "authRequired": false,
+      "authEnvVar": "ACETERNITY_PRO_TOKEN",
+      "license": "Custom Proprietary",
+      "redistributionAllowed": false,
+      "notes": "Free registry usable in end apps; kit redistribution restricted."
+    },
+    {
+      "id": "animata",
+      "name": "Animata",
+      "website": "https://animata.design",
+      "recordKind": "installable-component",
+      "distributionMethod": "github-repo",
+      "githubRepo": "codse/animata",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license."
+    },
+    {
+      "id": "animate-ui",
+      "name": "Animate UI",
+      "website": "https://animate-ui.com",
+      "recordKind": "design-reference",
+      "distributionMethod": "shadcn-registry",
+      "registryUrl": "https://animate-ui.com/r/registry.json",
+      "githubRepo": "imskyleen/animate-ui",
+      "authRequired": false,
+      "license": "MIT + Commons Clause",
+      "redistributionAllowed": false,
+      "notes": "Commons Clause prohibits mirroring as a competing UI kit."
+    },
+    {
+      "id": "border-beam",
+      "name": "Border Beam",
+      "website": "https://beam.jakubantalik.com",
+      "recordKind": "installable-component",
+      "distributionMethod": "github-repo",
+      "githubRepo": "Jakubantalik/Libraries.dev",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license."
+    },
+    {
+      "id": "breeze-ui",
+      "name": "Breeze UI",
+      "website": "https://www.breezeui.com",
+      "recordKind": "hybrid",
+      "distributionMethod": "private-shadcn-registry",
+      "registryUrl": "https://www.breezeui.com/r/{name}.json",
+      "authRequired": true,
+      "authEnvVar": "BREEZE_TOKEN",
+      "license": "Proprietary Commercial",
+      "redistributionAllowed": false,
+      "notes": "Requires paid BREEZE_TOKEN (bz_*). Never mirror source publicly."
+    },
+    {
+      "id": "coss-ui",
+      "name": "coss.com/ui",
+      "website": "https://coss.com/ui",
+      "recordKind": "installable-component",
+      "distributionMethod": "shadcn-registry",
+      "registryUrl": "https://coss.com/ui/r/registry.json",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Public @coss UI primitives registry."
+    },
+    {
+      "id": "cult-ui",
+      "name": "Cult UI",
+      "website": "https://www.cult-ui.com",
+      "recordKind": "installable-component",
+      "distributionMethod": "shadcn-registry",
+      "registryUrl": "https://www.cult-ui.com/r/registry.json",
+      "githubRepo": "nolly-studio/cult-ui",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license on core components."
+    },
+    {
+      "id": "eldoraui",
+      "name": "Eldora UI",
+      "website": "https://www.eldoraui.site",
+      "recordKind": "installable-component",
+      "distributionMethod": "shadcn-registry",
+      "registryUrl": "https://www.eldoraui.site/r/registry.json",
+      "githubRepo": "karthikmudunuri/eldoraui",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license and public shadcn registry JSON."
+    },
+    {
+      "id": "kokonutui",
+      "name": "Kokonut UI",
+      "website": "https://kokonutui.com",
+      "recordKind": "installable-component",
+      "distributionMethod": "shadcn-registry",
+      "registryUrl": "https://kokonutui.com/r/{name}.json",
+      "githubRepo": "kokonut-labs/kokonutui",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license and public shadcn registry."
+    },
+    {
+      "id": "metal-fx",
+      "name": "Liquid Metal FX",
+      "website": "https://metal.jakubantalik.com",
+      "recordKind": "installable-component",
+      "distributionMethod": "github-repo",
+      "githubRepo": "Jakubantalik/metal-fx",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license."
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "website": "https://mobbin.com",
+      "recordKind": "design-reference",
+      "distributionMethod": "design-gallery",
+      "authRequired": true,
+      "license": "Proprietary Design Archive",
+      "redistributionAllowed": false,
+      "notes": "Design screenshots & flows only; no component code."
+    },
+    {
+      "id": "originkit",
+      "name": "OriginKit",
+      "website": "https://originkit.dev",
+      "recordKind": "installable-component",
+      "distributionMethod": "manual-import",
+      "authRequired": true,
+      "authEnvVar": "ORIGINKIT_API_KEY",
+      "license": "Custom OriginKit (Authorized Local)",
+      "redistributionAllowed": false,
+      "notes": "7 local authorized files preserved in workspace."
+    },
+    {
+      "id": "smoothui",
+      "name": "SmoothUI",
+      "website": "https://smoothui.dev",
+      "recordKind": "installable-component",
+      "distributionMethod": "shadcn-registry",
+      "registryUrl": "https://smoothui.dev/r/registry.json",
+      "githubRepo": "educlopez/smoothui",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license and public shadcn registry."
+    },
+    {
+      "id": "thinking-orbs",
+      "name": "Thinking Orbs",
+      "website": "https://orbs.jakubantalik.com",
+      "recordKind": "installable-component",
+      "distributionMethod": "github-repo",
+      "githubRepo": "Jakubantalik/Libraries.dev",
+      "authRequired": false,
+      "license": "MIT",
+      "redistributionAllowed": true,
+      "notes": "Verified MIT license."
+    }
+  ],
+  "installables": [
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "animata--ai-button",
+      "slug": "ai-button",
+      "name": "Ai Button",
+      "category": "Buttons",
+      "sourceId": "animata",
+      "sourceWebsite": "https://animata.design",
+      "author": "codse",
+      "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/ai-button.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:codse/animata/animata/button/ai-button.tsx",
+      "framework": "React",
+      "dependencies": [
+        "@tsparticles/engine",
+        "@tsparticles/react",
+        "lucide-react",
+        "tsparticles"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/animata/ai-button/ai-button.tsx",
+          "targetPath": "animata/button/ai-button.tsx",
+          "type": "registry:component",
+          "sha256": "1bb014e8e692bf2b7641e29ae5f6b1ad79eedc031f19079395926fc5ce999509",
+          "bytes": 4296
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Ai Button imported verbatim from https://animata.design.",
+      "importedAt": "2026-12-11T06:28:37.054Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "animata--shining-button",
+      "slug": "shining-button",
+      "name": "Shining Button",
+      "category": "Buttons",
+      "sourceId": "animata",
+      "sourceWebsite": "https://animata.design",
+      "author": "codse",
+      "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/shining-button.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:codse/animata/animata/button/shining-button.tsx",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/animata/shining-button/shining-button.tsx",
+          "targetPath": "animata/button/shining-button.tsx",
+          "type": "registry:component",
+          "sha256": "d68b5c5a826f53db5d7640ef6d9a681a7e76c9e9a683f031317f674e34b9f446",
+          "bytes": 834
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Shining Button imported verbatim from https://animata.design.",
+      "importedAt": "2026-12-11T06:28:37.235Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "animata--slide-arrow-button",
+      "slug": "slide-arrow-button",
+      "name": "Slide Arrow Button",
+      "category": "Buttons",
+      "sourceId": "animata",
+      "sourceWebsite": "https://animata.design",
+      "author": "codse",
+      "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/slide-arrow-button.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:codse/animata/animata/button/slide-arrow-button.tsx",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/animata/slide-arrow-button/slide-arrow-button.tsx",
+          "targetPath": "animata/button/slide-arrow-button.tsx",
+          "type": "registry:component",
+          "sha256": "7bc00fbc63fce55d39144d3dbac752aca0285d97a865687230198d91d3db2582",
+          "bytes": 1289
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Slide Arrow Button imported verbatim from https://animata.design.",
+      "importedAt": "2026-12-11T06:28:37.345Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "animata--work-button",
+      "slug": "work-button",
+      "name": "Work Button",
+      "category": "Buttons",
+      "sourceId": "animata",
+      "sourceWebsite": "https://animata.design",
+      "author": "codse",
+      "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/work-button.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:codse/animata/animata/button/work-button.tsx",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/animata/work-button/work-button.tsx",
+          "targetPath": "animata/button/work-button.tsx",
+          "type": "registry:component",
+          "sha256": "b64270c2769920dcb7f22287dcb000b2edc41a73abd109c7945e696a579767e1",
+          "bytes": 665
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Work Button imported verbatim from https://animata.design.",
+      "importedAt": "2026-12-11T06:28:37.411Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "border-beam--borderbeam",
+      "slug": "borderbeam",
+      "name": "BorderBeam",
+      "category": "UI Components",
+      "sourceId": "border-beam",
+      "sourceWebsite": "https://beam.jakubantalik.com",
+      "author": "Jakub Antalik",
+      "sourceUrl": "https://github.com/Jakubantalik/Libraries.dev/blob/main/packages/border-beam/src/BorderBeam.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:Jakubantalik/Libraries.dev/packages/border-beam/src/BorderBeam.tsx",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/border-beam/borderbeam/BorderBeam.tsx",
+          "targetPath": "packages/border-beam/src/BorderBeam.tsx",
+          "type": "registry:component",
+          "sha256": "a05bd54e86fb65357d30c391aad77f3d9326154c2670532865988e0192bf1959",
+          "bytes": 14192
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "BorderBeam imported verbatim from https://beam.jakubantalik.com.",
+      "importedAt": "2026-12-11T06:28:37.497Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "coss-ui--accordion",
+      "slug": "accordion",
+      "name": "Accordion",
+      "category": "UI Components",
+      "sourceId": "coss-ui",
+      "sourceWebsite": "https://coss.com/ui",
+      "author": "coss-ui",
+      "sourceUrl": "https://coss.com/ui/r/accordion.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://coss.com/ui/r/accordion.json",
+      "framework": "React",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/coss-ui/accordion/accordion.tsx",
+          "targetPath": "registry/default/ui/accordion.tsx",
+          "type": "registry:ui",
+          "sha256": "b975e2a75b37fb44bca277dd85bf0825e98c3531036ca8d1543f6f4556cf56a5",
+          "bytes": 2203
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Accordion imported verbatim from https://coss.com/ui.",
+      "importedAt": "2026-12-11T06:28:37.782Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "coss-ui--badge",
+      "slug": "badge",
+      "name": "Badge",
+      "category": "UI Components",
+      "sourceId": "coss-ui",
+      "sourceWebsite": "https://coss.com/ui",
+      "author": "coss-ui",
+      "sourceUrl": "https://coss.com/ui/r/badge.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://coss.com/ui/r/badge.json",
+      "framework": "React",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/coss-ui/badge/badge.tsx",
+          "targetPath": "registry/default/ui/badge.tsx",
+          "type": "registry:ui",
+          "sha256": "60f73554b462ec5e2929ccc58c0522b069c07e1268dbfb67749c2837347b788b",
+          "bytes": 2819
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Badge imported verbatim from https://coss.com/ui.",
+      "importedAt": "2026-12-11T06:28:37.844Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "coss-ui--card",
+      "slug": "card",
+      "name": "Card",
+      "category": "Cards",
+      "sourceId": "coss-ui",
+      "sourceWebsite": "https://coss.com/ui",
+      "author": "coss-ui",
+      "sourceUrl": "https://coss.com/ui/r/card.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://coss.com/ui/r/card.json",
+      "framework": "React",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/coss-ui/card/card.tsx",
+          "targetPath": "registry/default/ui/card.tsx",
+          "type": "registry:ui",
+          "sha256": "b59dbc0bd5d61694fcf1948fb8134795b0f5a1bf0a28d8d6bc817297c73a006e",
+          "bytes": 7090
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Card imported verbatim from https://coss.com/ui.",
+      "importedAt": "2026-12-11T06:28:37.879Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "cult-ui--direction-aware-tabs",
+      "slug": "direction-aware-tabs",
+      "name": "Direction Aware Tabs",
+      "category": "Navigation",
+      "sourceId": "cult-ui",
+      "sourceWebsite": "https://cult-ui.com",
+      "author": "nolly-studio",
+      "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/direction-aware-tabs.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/direction-aware-tabs.tsx",
+      "framework": "React",
+      "dependencies": [
+        "motion",
+        "react-use-measure"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/cult-ui/direction-aware-tabs/direction-aware-tabs.tsx",
+          "targetPath": "apps/www/registry/default/ui/direction-aware-tabs.tsx",
+          "type": "registry:component",
+          "sha256": "e0fd337557453325a9cfcd25c803aa5aa57d137ebccbe12658415c7162c6a260",
+          "bytes": 4091
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Direction Aware Tabs imported verbatim from https://cult-ui.com.",
+      "importedAt": "2026-12-11T06:28:37.942Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "cult-ui--dock",
+      "slug": "dock",
+      "name": "Dock",
+      "category": "Navigation",
+      "sourceId": "cult-ui",
+      "sourceWebsite": "https://cult-ui.com",
+      "author": "nolly-studio",
+      "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/dock.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/dock.tsx",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/cult-ui/dock/dock.tsx",
+          "targetPath": "apps/www/registry/default/ui/dock.tsx",
+          "type": "registry:component",
+          "sha256": "847ae57ac9e44e46f8e9927bc8a7feaf7d778af2d6f63b11853960237494467e",
+          "bytes": 18061
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Dock imported verbatim from https://cult-ui.com.",
+      "importedAt": "2026-12-11T06:28:38.068Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "cult-ui--dynamic-island",
+      "slug": "dynamic-island",
+      "name": "Dynamic Island",
+      "category": "Motion & Transitions",
+      "sourceId": "cult-ui",
+      "sourceWebsite": "https://cult-ui.com",
+      "author": "nolly-studio",
+      "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/dynamic-island.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/dynamic-island.tsx",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/cult-ui/dynamic-island/dynamic-island.tsx",
+          "targetPath": "apps/www/registry/default/ui/dynamic-island.tsx",
+          "type": "registry:component",
+          "sha256": "689da225bf220b36aeb277223c384aecc328ff2a268a4f13e1d9c17aef3b8e51",
+          "bytes": 12536
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Dynamic Island imported verbatim from https://cult-ui.com.",
+      "importedAt": "2026-12-11T06:28:38.169Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "cult-ui--morph-surface",
+      "slug": "morph-surface",
+      "name": "Morph Surface",
+      "category": "Motion & Transitions",
+      "sourceId": "cult-ui",
+      "sourceWebsite": "https://cult-ui.com",
+      "author": "nolly-studio",
+      "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/morph-surface.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/morph-surface.tsx",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/cult-ui/morph-surface/morph-surface.tsx",
+          "targetPath": "apps/www/registry/default/ui/morph-surface.tsx",
+          "type": "registry:component",
+          "sha256": "f8ab774c836382307e1a298ff21398718489cbf21d29e77e7344d240dc58ebc9",
+          "bytes": 17039
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Morph Surface imported verbatim from https://cult-ui.com.",
+      "importedAt": "2026-12-11T06:28:38.228Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "cult-ui--texture-button",
+      "slug": "texture-button",
+      "name": "Texture Button",
+      "category": "Buttons",
+      "sourceId": "cult-ui",
+      "sourceWebsite": "https://cult-ui.com",
+      "author": "nolly-studio",
+      "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/texture-button.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/texture-button.tsx",
+      "framework": "React",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/cult-ui/texture-button/texture-button.tsx",
+          "targetPath": "apps/www/registry/default/ui/texture-button.tsx",
+          "type": "registry:component",
+          "sha256": "7307a44cf4ecc1e20d1e35df4fba2efa6d2a325963f6c5d1adc72081f7c910bf",
+          "bytes": 5824
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Texture Button imported verbatim from https://cult-ui.com.",
+      "importedAt": "2026-12-11T06:28:38.333Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "cult-ui--texture-card",
+      "slug": "texture-card",
+      "name": "Texture Card",
+      "category": "Text Animations",
+      "sourceId": "cult-ui",
+      "sourceWebsite": "https://cult-ui.com",
+      "author": "nolly-studio",
+      "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/texture-card.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/texture-card.tsx",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/cult-ui/texture-card/texture-card.tsx",
+          "targetPath": "apps/www/registry/default/ui/texture-card.tsx",
+          "type": "registry:component",
+          "sha256": "5a1084d98795fdd84b9802d545835604920f7550cbbb06afa809f3c246f8a33a",
+          "bytes": 4349
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Texture Card imported verbatim from https://cult-ui.com.",
+      "importedAt": "2026-12-11T06:28:38.382Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "eldoraui--animated-badge",
+      "slug": "animated-badge",
+      "name": "animated-badge",
+      "category": "UI Components",
+      "sourceId": "eldoraui",
+      "sourceWebsite": "https://eldoraui.site",
+      "author": "eldoraui",
+      "sourceUrl": "https://eldoraui.site/r/animated-badge.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://eldoraui.site/r/animated-badge.json",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react, CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/eldoraui/animated-badge/animated-badge.tsx",
+          "targetPath": "registry/eldoraui/animated-badge.tsx",
+          "type": "registry:ui",
+          "sha256": "89347f5ee078f69c4c9575c6e59b8ce3414b15e70075c93723ab0dfdafbe3c84",
+          "bytes": 4505
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "An animated badge component.",
+      "importedAt": "2026-12-11T06:28:38.419Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "eldoraui--blur-in-text",
+      "slug": "blur-in-text",
+      "name": "blur-in-text",
+      "category": "Text Animations",
+      "sourceId": "eldoraui",
+      "sourceWebsite": "https://eldoraui.site",
+      "author": "eldoraui",
+      "sourceUrl": "https://eldoraui.site/r/blur-in-text.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://eldoraui.site/r/blur-in-text.json",
+      "framework": "React",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/eldoraui/blur-in-text/blur-in-text.tsx",
+          "targetPath": "registry/eldoraui/blur-in-text.tsx",
+          "type": "registry:ui",
+          "sha256": "acfa7547187a6566b7940a63486c680800109d21a664e17e289c84ab969a2edf",
+          "bytes": 808
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A blur in text component.",
+      "importedAt": "2026-12-11T06:28:38.527Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "eldoraui--clerk-otp",
+      "slug": "clerk-otp",
+      "name": "clerk-otp",
+      "category": "Motion & Transitions",
+      "sourceId": "eldoraui",
+      "sourceWebsite": "https://www.eldoraui.site",
+      "author": "eldoraui",
+      "sourceUrl": "https://www.eldoraui.site/r/clerk-otp.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://www.eldoraui.site/r/clerk-otp.json",
+      "framework": "React",
+      "dependencies": [
+        "motion",
+        "react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/eldoraui/clerk-otp/clerk-otp.tsx",
+          "targetPath": "registry/eldoraui/clerk-otp.tsx",
+          "type": "registry:ui",
+          "sha256": "3f4f472242a954bc1a7a6b36a99ce80938a9c6a48aa6512a5252b2184d530bdc",
+          "bytes": 5555
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Needs Testing",
+      "description": "A clerk OTP component.",
+      "importedAt": "2026-12-11T06:28:38.577Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "eldoraui--hacker-background",
+      "slug": "hacker-background",
+      "name": "hacker-background",
+      "category": "Background Effects",
+      "sourceId": "eldoraui",
+      "sourceWebsite": "https://www.eldoraui.site",
+      "author": "eldoraui",
+      "sourceUrl": "https://www.eldoraui.site/r/hacker-background.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://www.eldoraui.site/r/hacker-background.json",
+      "framework": "React",
+      "dependencies": [
+        "react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/eldoraui/hacker-background/hacker-background.tsx",
+          "targetPath": "registry/eldoraui/hacker-background.tsx",
+          "type": "registry:ui",
+          "sha256": "83b4755c6d0fe2f0bec104fc80d71098fc743d3a3314a5a05e383b4370170597",
+          "bytes": 2190
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Needs Testing",
+      "description": "A hacker background component.",
+      "importedAt": "2026-12-11T06:28:38.619Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "eldoraui--marquee",
+      "slug": "marquee",
+      "name": "marquee",
+      "category": "Text Animations",
+      "sourceId": "eldoraui",
+      "sourceWebsite": "https://eldoraui.site",
+      "author": "eldoraui",
+      "sourceUrl": "https://eldoraui.site/r/marquee.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://eldoraui.site/r/marquee.json",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [
+        "utils"
+      ],
+      "animationLibrary": "CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/eldoraui/marquee/marquee.tsx",
+          "targetPath": "registry/eldoraui/marquee.tsx",
+          "type": "registry:ui",
+          "sha256": "ce8f328dff92d68bc5b274037f2670de2e5f487fc8fd8a27512b3889a41e61f1",
+          "bytes": 1152
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A performant, customizable marquee (scrolling text/content) component.",
+      "importedAt": "2026-12-11T06:28:38.666Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "eldoraui--svg-ripple-effect",
+      "slug": "svg-ripple-effect",
+      "name": "svg-ripple-effect",
+      "category": "UI Components",
+      "sourceId": "eldoraui",
+      "sourceWebsite": "https://www.eldoraui.site",
+      "author": "eldoraui",
+      "sourceUrl": "https://www.eldoraui.site/r/svg-ripple-effect.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://www.eldoraui.site/r/svg-ripple-effect.json",
+      "framework": "React",
+      "dependencies": [
+        "clsx",
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/eldoraui/svg-ripple-effect/svg-ripple-effect.tsx",
+          "targetPath": "registry/eldoraui/svg-ripple-effect.tsx",
+          "type": "registry:ui",
+          "sha256": "0da9fc60ddd4ff2cb98f6705e5d29919ab373ec50bd057b3955e0f03e8b1506e",
+          "bytes": 2242
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Needs Testing",
+      "description": "An SVG ripple effect component.",
+      "importedAt": "2026-12-11T06:28:38.753Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "eldoraui--wavy-text",
+      "slug": "wavy-text",
+      "name": "wavy-text",
+      "category": "Text Animations",
+      "sourceId": "eldoraui",
+      "sourceWebsite": "https://eldoraui.site",
+      "author": "eldoraui",
+      "sourceUrl": "https://eldoraui.site/r/wavy-text.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://eldoraui.site/r/wavy-text.json",
+      "framework": "React",
+      "dependencies": [
+        "clsx",
+        "motion",
+        "react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/eldoraui/wavy-text/wavy-text.tsx",
+          "targetPath": "registry/eldoraui/wavy-text.tsx",
+          "type": "registry:ui",
+          "sha256": "b336eb5402f6b8f66e13a307b4cd4539854fe869de114ef4f8d4b781de72e6eb",
+          "bytes": 1192
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A wavy text component.",
+      "importedAt": "2026-12-11T06:28:38.819Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--action-search-bar",
+      "slug": "action-search-bar",
+      "name": "Action Search Bar",
+      "category": "UI Components",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@kokonutui",
+      "sourceUrl": "https://kokonutui.com/r/action-search-bar.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/action-search-bar",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react, CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/action-search-bar/action-search-bar.tsx",
+          "targetPath": "components/kokonutui/action-search-bar.tsx",
+          "type": "registry:component",
+          "sha256": "657c92cf00dca08acce26ad44455e3b5ae1c34d30aa80c54d5fd7b927a0eb12f",
+          "bytes": 33597
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Command Palette with ⌘K, nested pages, fuzzy matching and in-row action progress",
+      "importedAt": "2026-12-11T06:28:38.883Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--ai-prompt",
+      "slug": "ai-prompt",
+      "name": "Ai Prompt",
+      "category": "UI Components",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@kokonutui",
+      "sourceUrl": "https://kokonutui.com/r/ai-prompt.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/ai-prompt",
+      "framework": "React",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "textarea"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/ai-prompt/ai-prompt.tsx",
+          "targetPath": "components/kokonutui/ai-prompt.tsx",
+          "type": "registry:component",
+          "sha256": "0fb4eca397ac4ce89de915481465f524b0c18c7f913da18fe4c4559004947a41",
+          "bytes": 40337
+        },
+        {
+          "relativePath": "catalog/original/kokonutui/ai-prompt/use-auto-resize-textarea.ts",
+          "targetPath": "hooks/use-auto-resize-textarea.ts",
+          "type": "registry:hook",
+          "sha256": "36e75150b74ad0d429f1eaa776e94823638266f7e1a70e35f929f16f9a9b8522",
+          "bytes": 1387
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "AI Prompt Input",
+      "importedAt": "2026-12-11T06:28:38.924Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--ai-reasoning",
+      "slug": "ai-reasoning",
+      "name": "Ai Reasoning",
+      "category": "UI Components",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@kokonutui",
+      "sourceUrl": "https://kokonutui.com/r/ai-reasoning.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/ai-reasoning",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react, OGL WebGL",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/ai-reasoning/ai-reasoning.tsx",
+          "targetPath": "components/kokonutui/ai-reasoning.tsx",
+          "type": "registry:component",
+          "sha256": "e7c3b772abd53913ce90d911725093e9aa4f4277d5418a2c0e328f05a402f1f2",
+          "bytes": 21233
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "AI Reasoning",
+      "importedAt": "2026-12-11T06:28:39.003Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--ai-voice",
+      "slug": "ai-voice",
+      "name": "Ai Voice",
+      "category": "UI Components",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@kokonutui",
+      "sourceUrl": "https://kokonutui.com/r/ai-voice.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/ai-voice",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/ai-voice/ai-voice.tsx",
+          "targetPath": "components/kokonutui/ai-voice.tsx",
+          "type": "registry:component",
+          "sha256": "d6e0116f73b932cb63b2da938b4d23f42f9348817752d5ed3ce235deecba3be4",
+          "bytes": 20743
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "AI Voice",
+      "importedAt": "2026-12-11T06:28:39.076Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--apple-activity-card",
+      "slug": "apple-activity-card",
+      "name": "Apple Activity Card",
+      "category": "Cards",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@kokonutui",
+      "sourceUrl": "https://kokonutui.com/r/apple-activity-card.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/apple-activity-card",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react, Three.js",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/apple-activity-card/apple-activity-card.tsx",
+          "targetPath": "components/kokonutui/apple-activity-card.tsx",
+          "type": "registry:component",
+          "sha256": "756489bca154c48ce16d79e0fda0c5e36bd0d52b49438108add188ee9df3cc88",
+          "bytes": 15801
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Apple Activity Card",
+      "importedAt": "2026-12-11T06:28:39.183Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--attract-button",
+      "slug": "attract-button",
+      "name": "Attract Button",
+      "category": "Buttons",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/attract-button.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/attract-button",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/attract-button/attract-button.tsx",
+          "targetPath": "components/kokonutui/attract-button.tsx",
+          "type": "registry:component",
+          "sha256": "fc0a6eed1472bc0f2f6b2a2fe075708f89f6f147a68f24e97eb63acecab570f0",
+          "bytes": 15224
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Attract Button",
+      "importedAt": "2026-12-11T06:28:39.241Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "kokonutui--background-paths",
+      "slug": "background-paths",
+      "name": "Background Paths",
+      "category": "Background Effects",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/background-paths.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/background-paths",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "Three.js",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/background-paths/background-paths.tsx",
+          "targetPath": "components/kokonutui/background-paths.tsx",
+          "type": "registry:component",
+          "sha256": "b93e31522e996582b45d9bf8805e51623209b037c13e61c36282ae00f2b1c7e3",
+          "bytes": 11397
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Background Paths",
+      "importedAt": "2026-12-11T06:28:39.283Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--bento-grid",
+      "slug": "bento-grid",
+      "name": "Bento Grid",
+      "category": "Cards",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/bento-grid.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/bento-grid",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/bento-grid/bento-grid.tsx",
+          "targetPath": "components/kokonutui/bento-grid.tsx",
+          "type": "registry:component",
+          "sha256": "02ae32d79145f781b4580b9101fa6eab1fc3ab8ed0207fc2165bb6ef800a7f51",
+          "bytes": 55663
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Widget Grid",
+      "importedAt": "2026-12-11T06:28:39.324Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--card-flip",
+      "slug": "card-flip",
+      "name": "Card Flip",
+      "category": "Cards",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/card-flip.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/card-flip",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "Three.js",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/card-flip/card-flip.tsx",
+          "targetPath": "components/kokonutui/card-flip.tsx",
+          "type": "registry:component",
+          "sha256": "bbd3e123b54dec7bb7d2b1bba27eba70142070f20015f308dce88a0ca1dcfaa6",
+          "bytes": 21690
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Flick Card",
+      "importedAt": "2026-12-11T06:28:39.365Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "kokonutui--dynamic-text",
+      "slug": "dynamic-text",
+      "name": "Dynamic Text",
+      "category": "Text Animations",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/dynamic-text.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/dynamic-text",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/dynamic-text/dynamic-text.tsx",
+          "targetPath": "components/kokonutui/dynamic-text.tsx",
+          "type": "registry:component",
+          "sha256": "3d52989115bd7578acb29b8a54c3956f18585dd5d8718f883a6b4529628fe3eb",
+          "bytes": 26635
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Dynamic Text. Morphing text where letters are physical",
+      "importedAt": "2026-12-11T06:28:39.468Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--gradient-button",
+      "slug": "gradient-button",
+      "name": "Gradient Button",
+      "category": "Buttons",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/gradient-button.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/gradient-button",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [
+        "button"
+      ],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/gradient-button/gradient-button.tsx",
+          "targetPath": "components/kokonutui/gradient-button.tsx",
+          "type": "registry:component",
+          "sha256": "a7f988de45681efc365da3309c139d878fefb1f086e1dab9e22debde3a6fa635",
+          "bytes": 8122
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Gradient Button",
+      "importedAt": "2026-12-11T06:28:39.519Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--hold-button",
+      "slug": "hold-button",
+      "name": "Hold Button",
+      "category": "Buttons",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/hold-button.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/hold-button",
+      "framework": "React",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/hold-button/hold-button.tsx",
+          "targetPath": "components/kokonutui/hold-button.tsx",
+          "type": "registry:component",
+          "sha256": "1ea07be4804361b4b84be43a66ff336ccfb10249352722f17d6aab943a3be571",
+          "bytes": 12330
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Hold Button",
+      "importedAt": "2026-12-11T06:28:39.551Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--metric-card",
+      "slug": "metric-card",
+      "name": "Metric Card",
+      "category": "Cards",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/metric-card.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/metric-card",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/metric-card/metric-card.tsx",
+          "targetPath": "components/kokonutui/metric-card.tsx",
+          "type": "registry:component",
+          "sha256": "cdd584a339ca211a9273af128a85d3f22d360b471f2ab33e7bdf4a71172430f9",
+          "bytes": 28235
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Metric Card",
+      "importedAt": "2026-12-11T06:28:39.613Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "kokonutui--morphic-navbar",
+      "slug": "morphic-navbar",
+      "name": "Morphic Navbar",
+      "category": "Navigation",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/morphic-navbar.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/morphic-navbar",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/morphic-navbar/morphic-navbar.tsx",
+          "targetPath": "components/kokonutui/morphic-navbar.tsx",
+          "type": "registry:component",
+          "sha256": "a95e3c6659b441f949e1454b02d38e869302395e9ffb643c8af9af47686ccab1",
+          "bytes": 23183
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Split Nav",
+      "importedAt": "2026-12-11T06:28:39.664Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "kokonutui--particle-button",
+      "slug": "particle-button",
+      "name": "Particle Button",
+      "category": "Buttons",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/particle-button.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/particle-button",
+      "framework": "React",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "animationLibrary": "motion/react, CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/particle-button/particle-button.tsx",
+          "targetPath": "components/kokonutui/particle-button.tsx",
+          "type": "registry:component",
+          "sha256": "7aa524b753840de287415d00f8db60b51f04d8397769732aae16dce8f7b46ef7",
+          "bytes": 15130
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Particle Button",
+      "importedAt": "2026-12-11T06:28:39.741Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--slide-to-confirm",
+      "slug": "slide-to-confirm",
+      "name": "Slide To Confirm",
+      "category": "UI Components",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/slide-to-confirm.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/slide-to-confirm",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react, CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/slide-to-confirm/slide-to-confirm.tsx",
+          "targetPath": "components/kokonutui/slide-to-confirm.tsx",
+          "type": "registry:component",
+          "sha256": "22d7c6de7738d4213c380fc414e46240332168e5c836dcb5926d06e386716837",
+          "bytes": 13876
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Slide to Confirm",
+      "importedAt": "2026-12-11T06:28:39.785Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--smooth-tab",
+      "slug": "smooth-tab",
+      "name": "Smooth Tab",
+      "category": "Navigation",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/smooth-tab.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/smooth-tab",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/smooth-tab/smooth-tab.tsx",
+          "targetPath": "components/kokonutui/smooth-tab.tsx",
+          "type": "registry:component",
+          "sha256": "42365d257c119788497f0fa591876d59046b03d13db816e55da6374b1298c6bd",
+          "bytes": 21467
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Swipe Tabs",
+      "importedAt": "2026-12-11T06:28:39.818Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--spending-ring",
+      "slug": "spending-ring",
+      "name": "Spending Ring",
+      "category": "UI Components",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/spending-ring.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/spending-ring",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/spending-ring/spending-ring.tsx",
+          "targetPath": "components/kokonutui/spending-ring.tsx",
+          "type": "registry:component",
+          "sha256": "bc9755aed00a0ff886c3c40291f282f61259860ad3d2db0cef10ce5794785755",
+          "bytes": 16134
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Spending Ring",
+      "importedAt": "2026-12-11T06:28:39.895Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "kokonutui--split-flap-text",
+      "slug": "split-flap-text",
+      "name": "Split Flap Text",
+      "category": "Text Animations",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/split-flap-text.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/split-flap-text",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/split-flap-text/split-flap-text.tsx",
+          "targetPath": "components/kokonutui/split-flap-text.tsx",
+          "type": "registry:component",
+          "sha256": "229788be435b89f02e54ed170157392edf2970ef57b2201752458e3f18d08bd9",
+          "bytes": 7420
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Split Flap Text",
+      "importedAt": "2026-12-11T06:28:39.928Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "kokonutui--type-writer",
+      "slug": "type-writer",
+      "name": "Type Writer",
+      "category": "Text Animations",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/type-writer.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/type-writer",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react, CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/type-writer/type-writer.tsx",
+          "targetPath": "components/kokonutui/type-writer.tsx",
+          "type": "registry:component",
+          "sha256": "419c7926a3eb163dee0fd99e5418bb84c0dcbf7afd03cd47b376e9915de8dbb4",
+          "bytes": 13141
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Typewriter",
+      "importedAt": "2026-12-11T06:28:39.982Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--uptime-card",
+      "slug": "uptime-card",
+      "name": "Uptime Card",
+      "category": "Cards",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "@dorianbaffier",
+      "sourceUrl": "https://kokonutui.com/r/uptime-card.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/uptime-card",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/uptime-card/uptime-card.tsx",
+          "targetPath": "components/kokonutui/uptime-card.tsx",
+          "type": "registry:component",
+          "sha256": "81480eb4cd8a92c8553205db4acdee86e93a2d018b263a0c356c9eeee9d4095c",
+          "bytes": 19321
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Uptime Card",
+      "importedAt": "2026-12-11T06:28:40.005Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "kokonutui--v0-button",
+      "slug": "v0-button",
+      "name": "V0 Button",
+      "category": "Buttons",
+      "sourceId": "kokonutui",
+      "sourceWebsite": "https://kokonutui.com",
+      "author": "kokonutui",
+      "sourceUrl": "https://kokonutui.com/r/v0-button.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @kokonutui/v0-button",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [
+        "button"
+      ],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/kokonutui/v0-button/v0-button.tsx",
+          "targetPath": "components/kokonutui/v0-button.tsx",
+          "type": "registry:component",
+          "sha256": "c21925e46640beca3780190d1ef93b85ab1610564a4cd4400b3e23dc940a7eee",
+          "bytes": 1978
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "V0 Button imported verbatim from https://kokonutui.com.",
+      "importedAt": "2026-12-11T06:28:40.046Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "metal-fx--metalfx",
+      "slug": "metalfx",
+      "name": "MetalFx",
+      "category": "UI Components",
+      "sourceId": "metal-fx",
+      "sourceWebsite": "https://metal.jakubantalik.com",
+      "author": "Jakub Antalik",
+      "sourceUrl": "https://github.com/Jakubantalik/metal-fx/blob/main/src/MetalFx.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:Jakubantalik/metal-fx/src/MetalFx.tsx",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/metal-fx/metalfx/MetalFx.tsx",
+          "targetPath": "src/MetalFx.tsx",
+          "type": "registry:component",
+          "sha256": "0d530e7b6a201c6e77d23893eb029260fa760b945dd5e208b4fb9384a52558a5",
+          "bytes": 14652
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "MetalFx imported verbatim from https://metal.jakubantalik.com.",
+      "importedAt": "2026-12-11T06:28:40.086Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "originkit--bloom-wave-text",
+      "slug": "bloom-wave-text",
+      "name": "Bloom Wave Interactive Text",
+      "category": "Text Animations",
+      "sourceId": "originkit",
+      "sourceWebsite": "https://originkit.dev",
+      "author": "OriginKit",
+      "sourceUrl": "https://originkit.dev",
+      "distributionMethod": "manual-import",
+      "installCommand": "npx originkit add bloom-wave-text",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "OGL WebGL",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "Custom OriginKit (Authorized Local)",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/originkit/bloom-wave-text/bloom-wave-text.tsx",
+          "targetPath": "src/components/originkit/bloom-wave-text.tsx",
+          "type": "registry:component",
+          "sha256": "819e22c9de883c120ce68fdc0125632fdc4ed67ee11f07be17f20dcf2837529c",
+          "bytes": 54417
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Interactive text shader/typography bloom ripple responding to cursor hover.",
+      "importedAt": "2026-12-11T06:28:40.397Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "originkit--crystal-glow",
+      "slug": "crystal-glow",
+      "name": "Crystal Glow Sparkle CTA",
+      "category": "Buttons",
+      "sourceId": "originkit",
+      "sourceWebsite": "https://originkit.dev",
+      "author": "OriginKit",
+      "sourceUrl": "https://originkit.dev",
+      "distributionMethod": "manual-import",
+      "installCommand": "npx originkit add crystal-glow",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react, CSS Animations",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "Custom OriginKit (Authorized Local)",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/originkit/crystal-glow/crystal-glow.tsx",
+          "targetPath": "src/components/originkit/crystal-glow.tsx",
+          "type": "registry:component",
+          "sha256": "dc337befe9c2f63d6692f9c5f08e92d4caed5840f80edbeb9b52c712e856b25e",
+          "bytes": 5802
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Extruded 3D text CTA button with crystalline diagonal glare sweep and sparkle stars.",
+      "importedAt": "2026-12-11T06:28:40.418Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "originkit--hexagon-hyperspace",
+      "slug": "hexagon-hyperspace",
+      "name": "Hexagon Hyperspace Tunnel",
+      "category": "Background Effects",
+      "sourceId": "originkit",
+      "sourceWebsite": "https://originkit.dev",
+      "author": "OriginKit",
+      "sourceUrl": "https://originkit.dev",
+      "distributionMethod": "manual-import",
+      "installCommand": "npx originkit add hexagon-hyperspace",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "WebGL",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "Custom OriginKit (Authorized Local)",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/originkit/hexagon-hyperspace/hexagon-hyperspace.tsx",
+          "targetPath": "src/components/originkit/hexagon-hyperspace.tsx",
+          "type": "registry:component",
+          "sha256": "851bbb1fbbf0e91b84a2b1441fe6ddb1017dfdc8a2f3f0df94a03d98bfff1b02",
+          "bytes": 33139
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "WebGL shader background where nested flat-top hexagon lanes stream outward in perspective.",
+      "importedAt": "2026-12-11T06:28:40.452Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "originkit--holo-flip-badge",
+      "slug": "holo-flip-badge",
+      "name": "Holo Flip Trading Badge",
+      "category": "3D Components",
+      "sourceId": "originkit",
+      "sourceWebsite": "https://originkit.dev",
+      "author": "OriginKit",
+      "sourceUrl": "https://originkit.dev",
+      "distributionMethod": "manual-import",
+      "installCommand": "npx originkit add holo-flip-badge",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "Custom OriginKit (Authorized Local)",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/originkit/holo-flip-badge/holo-flip-badge.tsx",
+          "targetPath": "src/components/originkit/holo-flip-badge.tsx",
+          "type": "registry:component",
+          "sha256": "43bb0da5fbb9dff497ecc374f476c9c66d9a420c654b520ae10abb8dbb4682c4",
+          "bytes": 54065
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "3D trading card hanging from a wire with pointer tilt and click-to-flip holographic back.",
+      "importedAt": "2026-12-11T06:28:40.552Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "originkit--qr-code-assemble",
+      "slug": "qr-code-assemble",
+      "name": "Particle QR Code Assemble",
+      "category": "Motion & Transitions",
+      "sourceId": "originkit",
+      "sourceWebsite": "https://originkit.dev",
+      "author": "OriginKit",
+      "sourceUrl": "https://originkit.dev",
+      "distributionMethod": "manual-import",
+      "installCommand": "npx originkit add qr-code-assemble",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "Custom OriginKit (Authorized Local)",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/originkit/qr-code-assemble/qr-code-assemble.tsx",
+          "targetPath": "src/components/originkit/qr-code-assemble.tsx",
+          "type": "registry:component",
+          "sha256": "fa6c8751ffc78191747f9ac848c587c2a8f33eaa5e6ef4d070ff2fafb1da21ee",
+          "bytes": 46712
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Scannable QR matrix whose modules animate along curved trajectories into place.",
+      "importedAt": "2026-12-11T06:28:40.628Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "originkit--satin-crescent-bloom",
+      "slug": "satin-crescent-bloom",
+      "name": "Satin Crescent Bloom Shader",
+      "category": "Background Effects",
+      "sourceId": "originkit",
+      "sourceWebsite": "https://originkit.dev",
+      "author": "OriginKit",
+      "sourceUrl": "https://originkit.dev",
+      "distributionMethod": "manual-import",
+      "installCommand": "npx originkit add satin-crescent-bloom",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "WebGL",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "Custom OriginKit (Authorized Local)",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/originkit/satin-crescent-bloom/satin-crescent-bloom.tsx",
+          "targetPath": "src/components/originkit/satin-crescent-bloom.tsx",
+          "type": "registry:component",
+          "sha256": "100ee0699e74e130eebfd327a5809dfdbea32cc844afbc326ca329b471182fac",
+          "bytes": 42420
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Full-frame WebGL shader of four mirrored satin crescents breathing around a dark core.",
+      "importedAt": "2026-12-11T06:28:40.695Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "originkit--status-dot-picker",
+      "slug": "status-dot-picker",
+      "name": "Morphing Status Dot Picker",
+      "category": "Navigation",
+      "sourceId": "originkit",
+      "sourceWebsite": "https://originkit.dev",
+      "author": "OriginKit",
+      "sourceUrl": "https://originkit.dev",
+      "distributionMethod": "manual-import",
+      "installCommand": "npx originkit add status-dot-picker",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "Three.js",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "Custom OriginKit (Authorized Local)",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/originkit/status-dot-picker/status-dot-picker.tsx",
+          "targetPath": "src/components/originkit/status-dot-picker.tsx",
+          "type": "registry:component",
+          "sha256": "e35fa8bd84b4c19fd5455af30e5482b3722c530618e249189348649268e2483a",
+          "bytes": 41097
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Avatar status indicator morphing smoothly into a three-button presence pill on hover.",
+      "importedAt": "2026-12-11T06:28:40.730Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--ai-approval",
+      "slug": "ai-approval",
+      "name": "Ai Approval",
+      "category": "Cards",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://smoothui.dev/r/ai-approval.json",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/ai-approval/index.tsx",
+          "targetPath": "components/smoothui/ai-approval/index.tsx",
+          "type": "registry:ui",
+          "sha256": "24d9bc1ce9df5b8829daad38d31047d6929909bc1889153c22fe26ff715713c8",
+          "bytes": 5628
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Human-in-the-loop approval card where the chosen option expands to fill the card while the alternatives collapse away.",
+      "importedAt": "2026-12-11T06:28:40.803Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--ai-citation",
+      "slug": "ai-citation",
+      "name": "Ai Citation",
+      "category": "Cards",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://smoothui.dev/r/ai-citation.json",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/ai-citation/index.tsx",
+          "targetPath": "components/smoothui/ai-citation/index.tsx",
+          "type": "registry:ui",
+          "sha256": "3ac11be371234d7add1d47dab430802dc494104a5cacb9bc2912be1c8a11197d",
+          "bytes": 5673
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Inline citation pill that opens an origin-aware source card, anchored to the pill it came from.",
+      "importedAt": "2026-12-11T06:28:40.846Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "smoothui--ai-context-meter",
+      "slug": "ai-context-meter",
+      "name": "Ai Context Meter",
+      "category": "Text Animations",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add https://smoothui.dev/r/ai-context-meter.json",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/ai-context-meter/index.tsx",
+          "targetPath": "components/smoothui/ai-context-meter/index.tsx",
+          "type": "registry:ui",
+          "sha256": "ceaf9623e9f6e2951449da90b12dbe6b625e937cecddf7f4ab141f08c210763b",
+          "bytes": 5949
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Context window meter whose ring fills and shifts hue at the warning threshold, never changing size.",
+      "importedAt": "2026-12-11T06:28:40.866Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--animated-tags",
+      "slug": "animated-tags",
+      "name": "Animated Tags",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/animated-tags",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/animated-tags/index.tsx",
+          "targetPath": "components/smoothui/animated-tags/index.tsx",
+          "type": "registry:ui",
+          "sha256": "f09fb7effa5eaea1c7d2c0b4c6509fe896a3de885dfef571a7cef9a87106e2bf",
+          "bytes": 4587
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A AnimatedTags component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:40.903Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "smoothui--aurora-curtain",
+      "slug": "aurora-curtain",
+      "name": "Aurora Curtain",
+      "category": "Background Effects",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/aurora-curtain",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react, Three.js, WebGL",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/aurora-curtain/index.tsx",
+          "targetPath": "components/smoothui/aurora-curtain/index.tsx",
+          "type": "registry:ui",
+          "sha256": "7b1025f47f5ca7582dcedf124da6f94ff624fa418eb691aeddfd61cdb6b5ba89",
+          "bytes": 19398
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "An AuroraCurtain background component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:40.943Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--contribution-graph",
+      "slug": "contribution-graph",
+      "name": "Contribution Graph",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/contribution-graph",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/contribution-graph/index.tsx",
+          "targetPath": "components/smoothui/contribution-graph/index.tsx",
+          "type": "registry:ui",
+          "sha256": "5b25c5d86a2772f10e6e39588fd5bb91010d2c10f68a573ad04b074af4fade5f",
+          "bytes": 11532
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A ContributionGraph component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.016Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--cta-1",
+      "slug": "cta-1",
+      "name": "Cta 1",
+      "category": "Background Effects",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/cta-1",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/cta-1/index.tsx",
+          "targetPath": "components/smoothui/cta-1/index.tsx",
+          "type": "registry:block",
+          "sha256": "276890143728beb55893ea76830419fce645611b7ad6e3859c7097727a4d4ce7",
+          "bytes": 1936
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Centered CTA block with radial glow background",
+      "importedAt": "2026-12-11T06:28:41.070Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--cta-2",
+      "slug": "cta-2",
+      "name": "Cta 2",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/cta-2",
+      "framework": "React",
+      "dependencies": [
+        "@/components",
+        "@/lib",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/data.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/cta-2/index.tsx",
+          "targetPath": "components/smoothui/cta-2/index.tsx",
+          "type": "registry:block",
+          "sha256": "7544658151c358d816e9044bd8060176a33be159dddd106d81956b3353727bda",
+          "bytes": 2684
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Split layout CTA block with text and illustration",
+      "importedAt": "2026-12-11T06:28:41.114Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--cta-3",
+      "slug": "cta-3",
+      "name": "Cta 3",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/cta-3",
+      "framework": "React",
+      "dependencies": [
+        "@/components",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/smooth-button.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/cta-3/index.tsx",
+          "targetPath": "components/smoothui/cta-3/index.tsx",
+          "type": "registry:block",
+          "sha256": "1417e5d60bbaccb9ff2b2eb7c13b584092f7527d5ff376b640dc67929fa3b42b",
+          "bytes": 1542
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Compact banner CTA block",
+      "importedAt": "2026-12-11T06:28:41.164Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--expandable-cards",
+      "slug": "expandable-cards",
+      "name": "Expandable Cards",
+      "category": "Cards",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/expandable-cards",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/expandable-cards/index.tsx",
+          "targetPath": "components/smoothui/expandable-cards/index.tsx",
+          "type": "registry:ui",
+          "sha256": "38983c5d87f797ebff9292fd96370836cc89d692408dea1cfd4c01547fae6d56",
+          "bytes": 8568
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A ExpandableCards component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.215Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--faq-1",
+      "slug": "faq-1",
+      "name": "Faq 1",
+      "category": "Navigation",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/faq-1",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/lib.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/faq-1/index.tsx",
+          "targetPath": "components/smoothui/faq-1/index.tsx",
+          "type": "registry:block",
+          "sha256": "496f757b11f48cb39e3b836e49fd26f86ab485967d3ddce394093b434de9406f",
+          "bytes": 9014
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "FAQ grid block with categorized tabs and icons",
+      "importedAt": "2026-12-11T06:28:41.266Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--features-1",
+      "slug": "features-1",
+      "name": "Features 1",
+      "category": "Cards",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/features-1",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/features-1/index.tsx",
+          "targetPath": "components/smoothui/features-1/index.tsx",
+          "type": "registry:block",
+          "sha256": "3aadbf79c1d0f00f2b585291e1b0df3a1a34d3d4cf0e5f6556c408d0143ee4d8",
+          "bytes": 7070
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Feature grid block with animated cards",
+      "importedAt": "2026-12-11T06:28:41.303Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--footer-1",
+      "slug": "footer-1",
+      "name": "Footer 1",
+      "category": "Website Sections",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/footer-1",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/footer-1/index.tsx",
+          "targetPath": "components/smoothui/footer-1/index.tsx",
+          "type": "registry:block",
+          "sha256": "434da652f97087f9feaead1d6b5152cbbb4f33265fba031dfd4870d4b0882eb2",
+          "bytes": 14818
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Simple footer block with links and social icons",
+      "importedAt": "2026-12-11T06:28:41.333Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--header-1",
+      "slug": "header-1",
+      "name": "Header 1",
+      "category": "Navigation",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/header-1",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/header-1/index.tsx",
+          "targetPath": "components/smoothui/header-1/index.tsx",
+          "type": "registry:block",
+          "sha256": "5134c508d21789b7fcad8d5cfb4ca98d31d42eb2f3b4900f32dfe100b97b37f9",
+          "bytes": 5573
+        },
+        {
+          "relativePath": "catalog/original/smoothui/header-1/hero-grid.module.css",
+          "targetPath": "components/smoothui/header-1/hero-grid.module.css",
+          "type": "registry:block",
+          "sha256": "91f68e607ba4824c83b7bc240f7549c400b86ce9a15ba829e630263e5017582b",
+          "bytes": 1473
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Modern header block with navigation and mobile menu",
+      "importedAt": "2026-12-11T06:28:41.353Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--header-2",
+      "slug": "header-2",
+      "name": "Header 2",
+      "category": "Navigation",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/header-2",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/shared.json",
+        "https://smoothui.dev/r/data.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/header-2/index.tsx",
+          "targetPath": "components/smoothui/header-2/index.tsx",
+          "type": "registry:block",
+          "sha256": "284bad3ce060e6478b48838ea56b121f98996b38c8618a21fea284d04915d6c0",
+          "bytes": 12454
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Header block with gradient logo and smooth animations",
+      "importedAt": "2026-12-11T06:28:41.377Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "blocks",
+      "id": "smoothui--logo-cloud-1",
+      "slug": "logo-cloud-1",
+      "name": "Logo Cloud 1",
+      "category": "Website Sections",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/logo-cloud-1",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://smoothui.dev/r/shared.json"
+      ],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/logo-cloud-1/index.tsx",
+          "targetPath": "components/smoothui/logo-cloud-1/index.tsx",
+          "type": "registry:block",
+          "sha256": "3c4056dd7b6ff9ad0f78f99762f547128abe9ba08e9a3e96962a615532775dff",
+          "bytes": 1604
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Simple logo cloud block with grid layout",
+      "importedAt": "2026-12-11T06:28:41.393Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--magnetic-button",
+      "slug": "magnetic-button",
+      "name": "Magnetic Button",
+      "category": "Buttons",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/magnetic-button",
+      "framework": "React",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/magnetic-button/index.tsx",
+          "targetPath": "components/smoothui/magnetic-button/index.tsx",
+          "type": "registry:ui",
+          "sha256": "1670680d46a1d794b9717d0c8daeb32103c200b96714459b7e812704397c390d",
+          "bytes": 4931
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "Button that subtly follows the cursor with magnetic effect",
+      "importedAt": "2026-12-11T06:28:41.458Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--power-off-slide",
+      "slug": "power-off-slide",
+      "name": "Power Off Slide",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/power-off-slide",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/power-off-slide/index.tsx",
+          "targetPath": "components/smoothui/power-off-slide/index.tsx",
+          "type": "registry:ui",
+          "sha256": "53a5cf7184b1587af3088aaa3fd83ac2f937cc30160fb8fe70d0561f16a7d121",
+          "bytes": 3571
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A PowerOffSlide component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.508Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--price-flow",
+      "slug": "price-flow",
+      "name": "Price Flow",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/price-flow",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/price-flow/index.tsx",
+          "targetPath": "components/smoothui/price-flow/index.tsx",
+          "type": "registry:ui",
+          "sha256": "56159dcd31f3b680cc9c21db7533a5f9c87a3f3a08d33ae31dc574d9f936709f",
+          "bytes": 3685
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A PriceFlow component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.569Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--reviews-carousel",
+      "slug": "reviews-carousel",
+      "name": "Reviews Carousel",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/reviews-carousel",
+      "framework": "React",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/smooth-button.json",
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/reviews-carousel/index.tsx",
+          "targetPath": "components/smoothui/reviews-carousel/index.tsx",
+          "type": "registry:ui",
+          "sha256": "2c046e6942dc4f4771d34ca2043b6540b8c70a094287bd23595af76a666ce615",
+          "bytes": 8194
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A ReviewsCarousel component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.651Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "smoothui--scramble-hover",
+      "slug": "scramble-hover",
+      "name": "Scramble Hover",
+      "category": "UI Components",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/scramble-hover",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/scramble-hover/index.tsx",
+          "targetPath": "components/smoothui/scramble-hover/index.tsx",
+          "type": "registry:ui",
+          "sha256": "db53bd60abab3317e036bd2ccf3a38c00695de69011cb17ee13d0600bb4f3e88",
+          "bytes": 3194
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A ScrambleHover component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.699Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "components",
+      "id": "smoothui--scrollable-card-stack",
+      "slug": "scrollable-card-stack",
+      "name": "Scrollable Card Stack",
+      "category": "Cards",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/scrollable-card-stack",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://smoothui.dev/r/tokens.json"
+      ],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/scrollable-card-stack/index.tsx",
+          "targetPath": "components/smoothui/scrollable-card-stack/index.tsx",
+          "type": "registry:ui",
+          "sha256": "fa7854440b73c898d059897ef5ee550a44921b32f075e9f71aa05cbc18199d35",
+          "bytes": 16838
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A ScrollableCardStack component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.744Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "smoothui--wave-text",
+      "slug": "wave-text",
+      "name": "Wave Text",
+      "category": "Text Animations",
+      "sourceId": "smoothui",
+      "sourceWebsite": "https://smoothui.dev",
+      "author": "Eduardo Calvo <edu@smoothui.dev>",
+      "sourceUrl": "https://smoothui.dev/r/registry.json",
+      "distributionMethod": "shadcn-registry",
+      "installCommand": "npx shadcn@latest add @smoothui/wave-text",
+      "framework": "React",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "animationLibrary": "motion/react",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/smoothui/wave-text/index.tsx",
+          "targetPath": "components/smoothui/wave-text/index.tsx",
+          "type": "registry:ui",
+          "sha256": "9b3342dd709751eae13cd391fda07dc1681e59709c825a5e429bbb212ab6df47",
+          "bytes": 1564
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "A WaveText component for SmoothUI.",
+      "importedAt": "2026-12-11T06:28:41.794Z"
+    },
+    {
+      "recordKind": "installable-component",
+      "bucket": "animations",
+      "id": "thinking-orbs--thinkingorb",
+      "slug": "thinkingorb",
+      "name": "ThinkingOrb",
+      "category": "Background Effects",
+      "sourceId": "thinking-orbs",
+      "sourceWebsite": "https://orbs.jakubantalik.com",
+      "author": "Jakub Antalik",
+      "sourceUrl": "https://github.com/Jakubantalik/Libraries.dev/blob/main/packages/thinking-orbs/src/ThinkingOrb.tsx",
+      "distributionMethod": "github-repo",
+      "installCommand": "github:Jakubantalik/Libraries.dev/packages/thinking-orbs/src/ThinkingOrb.tsx",
+      "framework": "React",
+      "dependencies": [],
+      "registryDependencies": [],
+      "animationLibrary": "CSS / None",
+      "interactionDetails": "Preserved original component interactions and event handlers.",
+      "license": "MIT",
+      "originalFiles": [
+        {
+          "relativePath": "catalog/original/thinking-orbs/thinkingorb/ThinkingOrb.tsx",
+          "targetPath": "packages/thinking-orbs/src/ThinkingOrb.tsx",
+          "type": "registry:component",
+          "sha256": "1c0bdc43869d2758919876f603b19f254e062c275e3869575d6660ec4f2f1bd0",
+          "bytes": 5765
+        }
+      ],
+      "previewAvailable": true,
+      "verificationStatus": "Verified",
+      "description": "ThinkingOrb imported verbatim from https://orbs.jakubantalik.com.",
+      "importedAt": "2026-12-11T06:28:41.834Z"
+    }
+  ],
+  "references": [
+    {
+      "id": "21st-dev--21st-dev-registry",
+      "slug": "21st-dev-registry",
+      "name": "21st.dev Community Registry",
+      "category": "UI Components",
+      "sourceId": "21st-dev",
+      "sourceWebsite": "https://21st.dev",
+      "author": "21st.dev Community",
+      "referenceUrl": "https://21st.dev/community/components",
+      "externalDemoUrl": "https://21st.dev",
+      "designDescription": "Open-source npm for design engineers and community shadcn registry marketplace.",
+      "screenshotOrPreviewNote": "Community marketplace of React components with live sandboxes and AI prompt copy.",
+      "license": "MIT (tooling) / Per-Author Components",
+      "attribution": "21st.dev Community (https://21st.dev)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:36.901Z"
+    },
+    {
+      "id": "60fps-design--60fps-motion-archive",
+      "slug": "60fps-motion-archive",
+      "name": "60fps.design Motion Archive",
+      "category": "Motion & Transitions",
+      "sourceId": "60fps-design",
+      "sourceWebsite": "https://60fps.design",
+      "author": "60fps.design",
+      "referenceUrl": "https://60fps.design",
+      "externalDemoUrl": "https://60fps.design",
+      "designDescription": "Curated archive of high-framerate UI animations and transitions.",
+      "screenshotOrPreviewNote": "Curated motion & micro-interaction showcase (Reference Only — no source code).",
+      "license": "Proprietary Gallery",
+      "attribution": "60fps.design (https://60fps.design)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:36.927Z"
+    },
+    {
+      "id": "aceternity-ui--aceternity-3d-blocks",
+      "slug": "aceternity-3d-blocks",
+      "name": "Aceternity UI Component Library",
+      "category": "UI Components",
+      "sourceId": "aceternity-ui",
+      "sourceWebsite": "https://ui.aceternity.com",
+      "author": "Manu Arora (Aceternity)",
+      "referenceUrl": "https://ui.aceternity.com/components",
+      "externalDemoUrl": "https://ui.aceternity.com",
+      "designDescription": "100+ free animated components plus Pro SaaS blocks via official Aceternity registry.",
+      "screenshotOrPreviewNote": "Custom proprietary terms restrict UI-kit redistribution; copy directly from official registry.",
+      "license": "Custom Proprietary (Free & Pro Tiers)",
+      "attribution": "Manu Arora (Aceternity) (https://ui.aceternity.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:36.965Z"
+    },
+    {
+      "id": "animate-ui--animate-ui-primitives",
+      "slug": "animate-ui-primitives",
+      "name": "Animate UI Animated Primitives",
+      "category": "Motion & Transitions",
+      "sourceId": "animate-ui",
+      "sourceWebsite": "https://animate-ui.com",
+      "author": "imskyleen",
+      "referenceUrl": "https://github.com/imskyleen/animate-ui",
+      "externalDemoUrl": "https://animate-ui.com",
+      "designDescription": "Animated drop-in primitives for Radix UI, Base UI, and React Aria.",
+      "screenshotOrPreviewNote": "MIT + Commons Clause prohibits mirroring as a competing component kit; install directly via @animate-ui/cli.",
+      "license": "MIT + Commons Clause",
+      "attribution": "imskyleen (https://animate-ui.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:37.467Z"
+    },
+    {
+      "id": "bestsaaswebdesigns--saas-design-catalog",
+      "slug": "saas-design-catalog",
+      "name": "BestSaaSWebDesigns Reference Gallery",
+      "category": "SaaS Designs",
+      "sourceId": "bestsaaswebdesigns",
+      "sourceWebsite": "https://bestsaaswebdesigns.com",
+      "author": "BestSaaSWebDesigns",
+      "referenceUrl": "https://bestsaaswebdesigns.com/curated-designs",
+      "externalDemoUrl": "https://bestsaaswebdesigns.com",
+      "designDescription": "Curated showcase of SaaS landing pages, heroes, pricing tables, FAQs, and footers.",
+      "screenshotOrPreviewNote": "553+ curated real SaaS marketing websites; design reference only.",
+      "license": "Proprietary Design Directory",
+      "attribution": "BestSaaSWebDesigns (https://bestsaaswebdesigns.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:37.477Z"
+    },
+    {
+      "id": "breeze-ui--breeze-shader-kit",
+      "slug": "breeze-shader-kit",
+      "name": "Breeze UI Components & Shaders",
+      "category": "Background Effects",
+      "sourceId": "breeze-ui",
+      "sourceWebsite": "https://www.breezeui.com",
+      "author": "Breeze UI",
+      "referenceUrl": "https://www.breezeui.com",
+      "externalDemoUrl": "https://www.breezeui.com",
+      "designDescription": "Commercial React, Tailwind CSS, and WebGL shader library distributed via private authenticated shadcn registry.",
+      "screenshotOrPreviewNote": "Commercial gated registry; visit official website for licensing.",
+      "license": "Proprietary Commercial",
+      "attribution": "Breeze UI (https://www.breezeui.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:37.732Z"
+    },
+    {
+      "id": "canvasui--canvasui-shaders",
+      "slug": "canvasui-shaders",
+      "name": "CanvasUI",
+      "category": "Background Effects",
+      "sourceId": "canvasui",
+      "sourceWebsite": "https://canvasui.dev",
+      "author": "David Haz",
+      "referenceUrl": "https://canvasui.dev",
+      "externalDemoUrl": "https://canvasui.dev",
+      "designDescription": "WebGL effects layered over HTML (Reference Only — Commons Clause).",
+      "screenshotOrPreviewNote": "WebGL effects over live HTML (MIT + Commons Clause v1.0).",
+      "license": "MIT + Commons Clause v1.0",
+      "attribution": "David Haz (https://canvasui.dev)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:37.735Z"
+    },
+    {
+      "id": "component-gallery--component-gallery-systems",
+      "slug": "component-gallery-systems",
+      "name": "The Component Gallery",
+      "category": "Design Inspiration",
+      "sourceId": "component-gallery",
+      "sourceWebsite": "https://component.gallery",
+      "author": "Iain Bean",
+      "referenceUrl": "https://component.gallery",
+      "externalDemoUrl": "https://component.gallery",
+      "designDescription": "Reference index of UI patterns across 95+ design systems.",
+      "screenshotOrPreviewNote": "Pattern comparison across 95+ public design systems.",
+      "license": "All Rights Reserved",
+      "attribution": "Iain Bean (https://component.gallery)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:37.737Z"
+    },
+    {
+      "id": "cta-gallery--cta-gallery-sections",
+      "slug": "cta-gallery-sections",
+      "name": "CTA Gallery",
+      "category": "Website Sections",
+      "sourceId": "cta-gallery",
+      "sourceWebsite": "https://cta.gallery",
+      "author": "CTA Gallery",
+      "referenceUrl": "https://cta.gallery",
+      "externalDemoUrl": "https://cta.gallery",
+      "designDescription": "Dedicated showcase of website call-to-action sections.",
+      "screenshotOrPreviewNote": "Call-to-action sections and conversion forms from across the web.",
+      "license": "Proprietary Gallery",
+      "attribution": "CTA Gallery (https://cta.gallery)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:37.929Z"
+    },
+    {
+      "id": "footer-design--footer-design-archive",
+      "slug": "footer-design-archive",
+      "name": "Footer.design",
+      "category": "Website Sections",
+      "sourceId": "footer-design",
+      "sourceWebsite": "https://footer.design",
+      "author": "Footer.design",
+      "referenceUrl": "https://footer.design",
+      "externalDemoUrl": "https://footer.design",
+      "designDescription": "Curated collection of website footer structures.",
+      "screenshotOrPreviewNote": "Curated index dedicated exclusively to creative website footers.",
+      "license": "Proprietary Gallery",
+      "attribution": "Footer.design (https://footer.design)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:38.859Z"
+    },
+    {
+      "id": "godly--godly-website",
+      "slug": "godly-website",
+      "name": "Godly.website Showcase",
+      "category": "Design Inspiration",
+      "sourceId": "godly",
+      "sourceWebsite": "https://godly.website",
+      "author": "Godly",
+      "referenceUrl": "https://godly.website",
+      "externalDemoUrl": "https://godly.website",
+      "designDescription": "Curated gallery of top interactive and visual websites.",
+      "screenshotOrPreviewNote": "Daily curated showcase linking to experimental live sites.",
+      "license": "Proprietary Showcase",
+      "attribution": "Godly (https://godly.website)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:38.861Z"
+    },
+    {
+      "id": "hover-dev--hover-dev-motion-kit",
+      "slug": "hover-dev-motion-kit",
+      "name": "Hover.dev Motion Components",
+      "category": "Motion & Transitions",
+      "sourceId": "hover-dev",
+      "sourceWebsite": "https://hover.dev",
+      "author": "Tom Is Loading (Hover.dev)",
+      "referenceUrl": "https://hover.dev/components",
+      "externalDemoUrl": "https://hover.dev",
+      "designDescription": "Interactive React, Tailwind CSS, and Framer Motion components and SaaS templates.",
+      "screenshotOrPreviewNote": "Free subset and commercial Pro library available directly at hover.dev.",
+      "license": "Commercial / Proprietary Pro",
+      "attribution": "Tom Is Loading (Hover.dev) (https://hover.dev)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:38.864Z"
+    },
+    {
+      "id": "land-book--land-book-gallery",
+      "slug": "land-book-gallery",
+      "name": "Land-book Landing Pages",
+      "category": "Landing Pages",
+      "sourceId": "land-book",
+      "sourceWebsite": "https://land-book.com",
+      "author": "Land-book",
+      "referenceUrl": "https://land-book.com",
+      "externalDemoUrl": "https://land-book.com",
+      "designDescription": "Curated gallery of website landing pages.",
+      "screenshotOrPreviewNote": "Hand-picked SaaS, portfolio, and startup landing pages.",
+      "license": "Proprietary Gallery",
+      "attribution": "Land-book (https://land-book.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:40.075Z"
+    },
+    {
+      "id": "mobbin--mobbin-app-flows",
+      "slug": "mobbin-app-flows",
+      "name": "Mobbin Mobile & Web App Flows",
+      "category": "Mobile App Designs",
+      "sourceId": "mobbin",
+      "sourceWebsite": "https://mobbin.com",
+      "author": "Mobbin Pte. Ltd.",
+      "referenceUrl": "https://mobbin.com",
+      "externalDemoUrl": "https://mobbin.com",
+      "designDescription": "Searchable design reference library of real iOS, Android, and web product screens and user journeys.",
+      "screenshotOrPreviewNote": "Design reference archive of real shipped apps; no component source code.",
+      "license": "Proprietary Design Archive",
+      "attribution": "Mobbin Pte. Ltd. (https://mobbin.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:40.381Z"
+    },
+    {
+      "id": "oversight-supply--oversight-supply-templates",
+      "slug": "oversight-supply-templates",
+      "name": "Oversight Supply",
+      "category": "Complete Templates",
+      "sourceId": "oversight-supply",
+      "sourceWebsite": "https://supply.madebyoversight.com",
+      "author": "Oversight",
+      "referenceUrl": "https://supply.madebyoversight.com",
+      "externalDemoUrl": "https://supply.madebyoversight.com",
+      "designDescription": "Commercial Webflow/Framer template & section marketplace.",
+      "screenshotOrPreviewNote": "192+ design references, 51 sections, and AI video kits (commercial license).",
+      "license": "Commercial Template License",
+      "attribution": "Oversight (https://supply.madebyoversight.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:40.780Z"
+    },
+    {
+      "id": "reactdrops--reactdrops-webgl",
+      "slug": "reactdrops-webgl",
+      "name": "ReactDrops",
+      "category": "3D Components",
+      "sourceId": "reactdrops",
+      "sourceWebsite": "https://reactdrops.dev",
+      "author": "@_crisjav",
+      "referenceUrl": "https://reactdrops.dev",
+      "externalDemoUrl": "https://reactdrops.dev",
+      "designDescription": "Advanced React/WebGL components (Reference Only — redistribution restricted).",
+      "screenshotOrPreviewNote": "Source-available React/WebGL components (ReactDrops Component License 1.0).",
+      "license": "ReactDrops Component License 1.0",
+      "attribution": "@_crisjav (https://reactdrops.dev)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:40.782Z"
+    },
+    {
+      "id": "refero--refero-design-archive",
+      "slug": "refero-design-archive",
+      "name": "Refero Design Flows",
+      "category": "Dashboard Designs",
+      "sourceId": "refero",
+      "sourceWebsite": "https://refero.design",
+      "author": "Refero",
+      "referenceUrl": "https://refero.design",
+      "externalDemoUrl": "https://refero.design",
+      "designDescription": "UI/UX design reference archive mapping real product pages and flows.",
+      "screenshotOrPreviewNote": "Real-world web app dashboards, onboarding, and user flow captures.",
+      "license": "Proprietary / Freemium",
+      "attribution": "Refero (https://refero.design)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:40.784Z"
+    },
+    {
+      "id": "skiper-ui--skiper-ui-registry",
+      "slug": "skiper-ui-registry",
+      "name": "Skiper UI Registry",
+      "category": "UI Components",
+      "sourceId": "skiper-ui",
+      "sourceWebsite": "https://skiper-ui.com",
+      "author": "gxuri",
+      "referenceUrl": "https://skiper-ui.com",
+      "externalDemoUrl": "https://skiper-ui.com",
+      "designDescription": "Interaction-heavy animated components, dynamic islands, and cursor trails.",
+      "screenshotOrPreviewNote": "Free & token-gated Pro registry via npx shadcn add @skiper-ui/<name>.",
+      "license": "Commercial Free/Pro Registry",
+      "attribution": "gxuri (https://skiper-ui.com)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:40.786Z"
+    },
+    {
+      "id": "supahero--supahero-heroes",
+      "slug": "supahero-heroes",
+      "name": "Supahero Hero Archive",
+      "category": "Hero Sections",
+      "sourceId": "supahero",
+      "sourceWebsite": "https://supahero.io",
+      "author": "Supahero",
+      "referenceUrl": "https://supahero.io",
+      "externalDemoUrl": "https://supahero.io",
+      "designDescription": "Curated inspiration gallery dedicated to hero sections.",
+      "screenshotOrPreviewNote": "Focused gallery of above-the-fold hero section layouts.",
+      "license": "Proprietary Gallery",
+      "attribution": "Supahero (https://supahero.io)",
+      "recordKind": "design-reference",
+      "verificationStatus": "Reference Only",
+      "recordedAt": "2026-12-11T06:28:41.823Z"
+    }
+  ]
+}

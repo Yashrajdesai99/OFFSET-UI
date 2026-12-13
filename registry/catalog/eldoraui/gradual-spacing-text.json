@@ -1,0 +1,36 @@
+{
+  "id": "eldoraui--gradual-spacing-text",
+  "slug": "gradual-spacing-text",
+  "name": "gradual-spacing-text",
+  "category": "Text Animations",
+  "sourceWebsite": "https://eldoraui.site",
+  "sourceSlug": "eldoraui",
+  "author": "eldoraui",
+  "sourceUrl": "https://eldoraui.site/r/gradual-spacing-text.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://eldoraui.site/r/gradual-spacing-text.json",
+  "framework": "React",
+  "dependencies": [
+    "clsx",
+    "motion",
+    "react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "A gradual spacing text component.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/eldoraui/gradual-spacing-text/gradual-spacing-text.tsx",
+      "targetPath": "registry/eldoraui/gradual-spacing-text.tsx",
+      "type": "registry:ui",
+      "sha256": "2956f928f391d93321ea7c03b808f9c1b1b9b07cfa5df2a8e1d8c070039e3958",
+      "bytes": 1168
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:43.010Z"
+}

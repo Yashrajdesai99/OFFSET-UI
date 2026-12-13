@@ -1,0 +1,45 @@
+{
+  "id": "kokonutui--ai-prompt",
+  "slug": "ai-prompt",
+  "name": "Ai Prompt",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@kokonutui",
+  "sourceUrl": "https://kokonutui.com/r/ai-prompt.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/ai-prompt",
+  "framework": "React",
+  "dependencies": [
+    "@base-ui/react",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "textarea"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "AI Prompt Input",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/ai-prompt/ai-prompt.tsx",
+      "targetPath": "components/kokonutui/ai-prompt.tsx",
+      "type": "registry:component",
+      "sha256": "0fb4eca397ac4ce89de915481465f524b0c18c7f913da18fe4c4559004947a41",
+      "bytes": 40337
+    },
+    {
+      "relativePath": "registry/original/kokonutui/ai-prompt/use-auto-resize-textarea.ts",
+      "targetPath": "hooks/use-auto-resize-textarea.ts",
+      "type": "registry:hook",
+      "sha256": "36e75150b74ad0d429f1eaa776e94823638266f7e1a70e35f929f16f9a9b8522",
+      "bytes": 1387
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:54.211Z"
+}

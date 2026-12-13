@@ -1,0 +1,18 @@
+{
+  "id": "mobbin--mobbin-app-flows",
+  "slug": "mobbin-app-flows",
+  "name": "Mobbin Mobile & Web App Flows",
+  "category": "Mobile App Designs",
+  "sourceId": "mobbin",
+  "sourceWebsite": "https://mobbin.com",
+  "author": "Mobbin Pte. Ltd.",
+  "referenceUrl": "https://mobbin.com",
+  "externalDemoUrl": "https://mobbin.com",
+  "designDescription": "Searchable design reference library of real iOS, Android, and web product screens and user journeys.",
+  "screenshotOrPreviewNote": "Design reference archive of real shipped apps; no component source code.",
+  "license": "Proprietary Design Archive",
+  "attribution": "Mobbin Pte. Ltd. (https://mobbin.com)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:40.381Z"
+}

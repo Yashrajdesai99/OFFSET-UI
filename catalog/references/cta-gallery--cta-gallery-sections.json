@@ -1,0 +1,18 @@
+{
+  "id": "cta-gallery--cta-gallery-sections",
+  "slug": "cta-gallery-sections",
+  "name": "CTA Gallery",
+  "category": "Website Sections",
+  "sourceId": "cta-gallery",
+  "sourceWebsite": "https://cta.gallery",
+  "author": "CTA Gallery",
+  "referenceUrl": "https://cta.gallery",
+  "externalDemoUrl": "https://cta.gallery",
+  "designDescription": "Dedicated showcase of website call-to-action sections.",
+  "screenshotOrPreviewNote": "Call-to-action sections and conversion forms from across the web.",
+  "license": "Proprietary Gallery",
+  "attribution": "CTA Gallery (https://cta.gallery)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:37.929Z"
+}

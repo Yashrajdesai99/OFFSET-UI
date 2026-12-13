@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "kokonutui--split-flap-text",
+  "slug": "split-flap-text",
+  "name": "Split Flap Text",
+  "category": "Text Animations",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/split-flap-text.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/split-flap-text",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/split-flap-text/split-flap-text.tsx",
+      "targetPath": "components/kokonutui/split-flap-text.tsx",
+      "type": "registry:component",
+      "sha256": "229788be435b89f02e54ed170157392edf2970ef57b2201752458e3f18d08bd9",
+      "bytes": 7420
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Split Flap Text",
+  "importedAt": "2026-12-11T06:28:39.928Z"
+}

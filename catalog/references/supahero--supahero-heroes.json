@@ -1,0 +1,18 @@
+{
+  "id": "supahero--supahero-heroes",
+  "slug": "supahero-heroes",
+  "name": "Supahero Hero Archive",
+  "category": "Hero Sections",
+  "sourceId": "supahero",
+  "sourceWebsite": "https://supahero.io",
+  "author": "Supahero",
+  "referenceUrl": "https://supahero.io",
+  "externalDemoUrl": "https://supahero.io",
+  "designDescription": "Curated inspiration gallery dedicated to hero sections.",
+  "screenshotOrPreviewNote": "Focused gallery of above-the-fold hero section layouts.",
+  "license": "Proprietary Gallery",
+  "attribution": "Supahero (https://supahero.io)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:41.823Z"
+}

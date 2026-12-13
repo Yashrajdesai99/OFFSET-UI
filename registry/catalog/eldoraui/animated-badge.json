@@ -1,0 +1,35 @@
+{
+  "id": "eldoraui--animated-badge",
+  "slug": "animated-badge",
+  "name": "animated-badge",
+  "category": "UI Components",
+  "sourceWebsite": "https://eldoraui.site",
+  "sourceSlug": "eldoraui",
+  "author": "eldoraui",
+  "sourceUrl": "https://eldoraui.site/r/animated-badge.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://eldoraui.site/r/animated-badge.json",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react, CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "An animated badge component.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/eldoraui/animated-badge/animated-badge.tsx",
+      "targetPath": "registry/eldoraui/animated-badge.tsx",
+      "type": "registry:ui",
+      "sha256": "89347f5ee078f69c4c9575c6e59b8ce3414b15e70075c93723ab0dfdafbe3c84",
+      "bytes": 4505
+    }
+  ],
+  "ingestedAt": "2026-12-11T05:07:06.205Z"
+}

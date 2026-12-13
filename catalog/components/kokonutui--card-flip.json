@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "kokonutui--card-flip",
+  "slug": "card-flip",
+  "name": "Card Flip",
+  "category": "Cards",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/card-flip.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/card-flip",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "Three.js",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/card-flip/card-flip.tsx",
+      "targetPath": "components/kokonutui/card-flip.tsx",
+      "type": "registry:component",
+      "sha256": "bbd3e123b54dec7bb7d2b1bba27eba70142070f20015f308dce88a0ca1dcfaa6",
+      "bytes": 21690
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Flick Card",
+  "importedAt": "2026-12-11T06:28:39.365Z"
+}

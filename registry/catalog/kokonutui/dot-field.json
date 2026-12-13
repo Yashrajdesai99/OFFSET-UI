@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--dot-field",
+  "slug": "dot-field",
+  "name": "Dot Field",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/dot-field.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/dot-field",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Dot Field",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/dot-field/dot-field.tsx",
+      "targetPath": "components/kokonutui/dot-field.tsx",
+      "type": "registry:component",
+      "sha256": "a11d4e1edc2f69cc199e1ba2fd975e850586f76b9848ec9b8658c91de817670a",
+      "bytes": 23456
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:39.843Z"
+}

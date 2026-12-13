@@ -1,0 +1,36 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "kokonutui--ai-reasoning",
+  "slug": "ai-reasoning",
+  "name": "Ai Reasoning",
+  "category": "UI Components",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@kokonutui",
+  "sourceUrl": "https://kokonutui.com/r/ai-reasoning.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/ai-reasoning",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react, OGL WebGL",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/ai-reasoning/ai-reasoning.tsx",
+      "targetPath": "components/kokonutui/ai-reasoning.tsx",
+      "type": "registry:component",
+      "sha256": "e7c3b772abd53913ce90d911725093e9aa4f4277d5418a2c0e328f05a402f1f2",
+      "bytes": 21233
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "AI Reasoning",
+  "importedAt": "2026-12-11T06:28:39.003Z"
+}

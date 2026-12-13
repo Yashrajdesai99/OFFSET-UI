@@ -1,0 +1,34 @@
+{
+  "id": "cult-ui--three-d-carousel",
+  "slug": "three-d-carousel",
+  "name": "Three D Carousel",
+  "category": "3D Components",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "cult-ui",
+  "sourceUrl": "https://www.cult-ui.com/r/three-d-carousel.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @cult-ui/three-d-carousel",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "3D carousel component with perspective effects and smooth item transitions",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/three-d-carousel/three-d-carousel.tsx",
+      "targetPath": "registry/default/ui/three-d-carousel.tsx",
+      "type": "registry:ui",
+      "sha256": "3f9b720cf86edbec294ad1f31bcbff4c003e8d975dbaec1aa6e78704ddbd4948",
+      "bytes": 6870
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:41.843Z"
+}

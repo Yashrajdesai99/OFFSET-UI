@@ -1,0 +1,13 @@
+{
+  "id": "21st-dev",
+  "name": "21st.dev",
+  "website": "https://21st.dev",
+  "recordKind": "hybrid",
+  "distributionMethod": "private-shadcn-registry",
+  "registryUrl": "https://21st.dev/r/{style}/{name}.json",
+  "authRequired": true,
+  "authEnvVar": "21ST_API_KEY",
+  "license": "MIT (tooling) / Per-Author Components",
+  "redistributionAllowed": false,
+  "notes": "Membership & API key required for protected registry installs."
+}

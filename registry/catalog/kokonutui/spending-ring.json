@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--spending-ring",
+  "slug": "spending-ring",
+  "name": "Spending Ring",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/spending-ring.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/spending-ring",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Spending Ring",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/spending-ring/spending-ring.tsx",
+      "targetPath": "components/kokonutui/spending-ring.tsx",
+      "type": "registry:component",
+      "sha256": "bc9755aed00a0ff886c3c40291f282f61259860ad3d2db0cef10ce5794785755",
+      "bytes": 16134
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:37.252Z"
+}

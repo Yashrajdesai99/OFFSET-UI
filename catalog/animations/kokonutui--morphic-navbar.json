@@ -1,0 +1,35 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "kokonutui--morphic-navbar",
+  "slug": "morphic-navbar",
+  "name": "Morphic Navbar",
+  "category": "Navigation",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/morphic-navbar.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/morphic-navbar",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/morphic-navbar/morphic-navbar.tsx",
+      "targetPath": "components/kokonutui/morphic-navbar.tsx",
+      "type": "registry:component",
+      "sha256": "a95e3c6659b441f949e1454b02d38e869302395e9ffb643c8af9af47686ccab1",
+      "bytes": 23183
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Split Nav",
+  "importedAt": "2026-12-11T06:28:39.664Z"
+}

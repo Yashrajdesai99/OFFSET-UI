@@ -1,0 +1,35 @@
+{
+  "id": "coss-ui--badge",
+  "slug": "badge",
+  "name": "Badge",
+  "category": "UI Components",
+  "sourceWebsite": "https://coss.com/ui",
+  "sourceSlug": "coss-ui",
+  "author": "coss-ui",
+  "sourceUrl": "https://coss.com/ui/r/badge.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://coss.com/ui/r/badge.json",
+  "framework": "React",
+  "dependencies": [
+    "@base-ui/react",
+    "class-variance-authority"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Badge imported verbatim from https://coss.com/ui.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/coss-ui/badge/badge.tsx",
+      "targetPath": "registry/default/ui/badge.tsx",
+      "type": "registry:ui",
+      "sha256": "60f73554b462ec5e2929ccc58c0522b069c07e1268dbfb67749c2837347b788b",
+      "bytes": 2819
+    }
+  ],
+  "ingestedAt": "2026-12-11T05:07:06.436Z"
+}

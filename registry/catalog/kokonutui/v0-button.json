@@ -1,0 +1,34 @@
+{
+  "id": "kokonutui--v0-button",
+  "slug": "v0-button",
+  "name": "V0 Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "kokonutui",
+  "sourceUrl": "https://kokonutui.com/r/v0-button.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/v0-button",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [
+    "button"
+  ],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "V0 Button imported verbatim from https://kokonutui.com.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/v0-button/v0-button.tsx",
+      "targetPath": "components/kokonutui/v0-button.tsx",
+      "type": "registry:component",
+      "sha256": "c21925e46640beca3780190d1ef93b85ab1610564a4cd4400b3e23dc940a7eee",
+      "bytes": 1978
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:36.649Z"
+}

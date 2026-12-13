@@ -1,0 +1,35 @@
+{
+  "id": "kokonutui--slide-to-confirm",
+  "slug": "slide-to-confirm",
+  "name": "Slide To Confirm",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/slide-to-confirm.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/slide-to-confirm",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react, CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Slide to Confirm",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/slide-to-confirm/slide-to-confirm.tsx",
+      "targetPath": "components/kokonutui/slide-to-confirm.tsx",
+      "type": "registry:component",
+      "sha256": "22d7c6de7738d4213c380fc414e46240332168e5c836dcb5926d06e386716837",
+      "bytes": 13876
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:36.514Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "kokonutui--ai-voice",
+  "slug": "ai-voice",
+  "name": "Ai Voice",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@kokonutui",
+  "sourceUrl": "https://kokonutui.com/r/ai-voice.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/ai-voice",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "AI Voice",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/ai-voice/ai-voice.tsx",
+      "targetPath": "components/kokonutui/ai-voice.tsx",
+      "type": "registry:component",
+      "sha256": "d6e0116f73b932cb63b2da938b4d23f42f9348817752d5ed3ce235deecba3be4",
+      "bytes": 20743
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:37.435Z"
+}

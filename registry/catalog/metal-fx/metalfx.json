@@ -1,0 +1,32 @@
+{
+  "id": "metal-fx--metalfx",
+  "slug": "metalfx",
+  "name": "MetalFx",
+  "category": "UI Components",
+  "sourceWebsite": "https://metal.jakubantalik.com",
+  "sourceSlug": "metal-fx",
+  "author": "Jakub Antalik",
+  "sourceUrl": "https://github.com/Jakubantalik/metal-fx/blob/main/src/MetalFx.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:Jakubantalik/metal-fx/src/MetalFx.tsx",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "MetalFx imported verbatim from https://metal.jakubantalik.com.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/metal-fx/metalfx/MetalFx.tsx",
+      "targetPath": "src/MetalFx.tsx",
+      "type": "registry:component",
+      "sha256": "0d530e7b6a201c6e77d23893eb029260fa760b945dd5e208b4fb9384a52558a5",
+      "bytes": 14652
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:06:08.996Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--cradle-text",
+  "slug": "cradle-text",
+  "name": "Cradle Text",
+  "category": "Text Animations",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/cradle-text.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/cradle-text",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Cradle Text",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/cradle-text/cradle-text.tsx",
+      "targetPath": "components/kokonutui/cradle-text.tsx",
+      "type": "registry:component",
+      "sha256": "79ed4e5a3051a3b5383acd5a3d21f9a077a2587ffe8f6148bf20d6703d7e2816",
+      "bytes": 16484
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:40.503Z"
+}

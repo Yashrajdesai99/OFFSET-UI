@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T15:10:00.000Z",
+  "title": "Design System: Tessera",
+  "extensions": {
+    "colorMeta": {
+      "abyss-black": {
+        "role": "neutral",
+        "displayName": "Abyss Black",
+        "canonical": "#000000",
+        "tonalRamp": ["#000000", "#050908", "#0A1010", "#11181B", "#1C2629", "#344145", "#6B787B", "#B4BCBE"]
+      },
+      "obsidian-surface": {
+        "role": "neutral",
+        "displayName": "Obsidian Surface",
+        "canonical": "#0A1010",
+        "tonalRamp": ["#030506", "#060A0B", "#0A1010", "#11181B", "#1A2428", "#2B383D", "#5E6B6E", "#A6B0B2"]
+      },
+      "optical-ice": {
+        "role": "primary",
+        "displayName": "Optical Ice",
+        "canonical": "#F2F2F2",
+        "tonalRamp": ["#1C1F20", "#383D3E", "#5C6364", "#828A8C", "#B4BCBE", "#D6DCDE", "#F2F2F2", "#FFFFFF"]
+      },
+      "cobalt-pulse": {
+        "role": "primary",
+        "displayName": "Cobalt Pulse",
+        "canonical": "#0038FF",
+        "tonalRamp": ["#000D40", "#001A7A", "#002AD4", "#0038FF", "#295BFF", "#5C85FF", "#94B2FF", "#DCE6FF"]
+      },
+      "signal-crimson": {
+        "role": "secondary",
+        "displayName": "Signal Crimson",
+        "canonical": "#FF3B30",
+        "tonalRamp": ["#3D0A07", "#73140E", "#B32119", "#FF3B30", "#FF6961", "#FF958F", "#FFC3BF", "#FFEBE9"]
+      }
+    },
+    "typographyMeta": {
+      "display-xl": { "displayName": "Display XL", "purpose": "Curated Directory hero display heading." },
+      "wordmark": { "displayName": "Wordmark", "purpose": "Hero viewport Tessera brand wordmark." },
+      "display": { "displayName": "Display", "purpose": "Brand wordmark and specimen exhibition headlines." },
+      "headline": { "displayName": "Headline", "purpose": "Below-fold architectural section leads and Explorer titles." },
+      "body": { "displayName": "Body", "purpose": "Specimen summaries, documentation copy, and usage guidance." },
+      "label": { "displayName": "Label", "purpose": "Bracketed HUD navigation, matrix pins, and telemetry tables." },
+      "micro": { "displayName": "Micro", "purpose": "Dense specimen tag chips, category counts, and matrix cell telemetry." },
+      "micro-hud": { "displayName": "Micro HUD", "purpose": "Hero callout elbow tags and bottom HUD edge readouts." }
+    },
+    "shadows": [
+      {
+        "name": "bevel-tile",
+        "value": "inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 -1px 0 rgba(0, 0, 0, 0.55)",
+        "purpose": "Physical bevel highlights across the 22x10 refractive glass matrix tiles."
+      },
+      {
+        "name": "modal-glass",
+        "value": "0 18px 42px -12px rgba(0, 0, 0, 0.85)",
+        "purpose": "Command palette, toast notices, and quick-inspect overlays."
+      }
+    ],
+    "motion": [
+      { "name": "ease-optical", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Tab and modal transitions (160-200ms)." },
+      { "name": "spring-hud", "value": "spring(stiffness: 460, damping: 34)", "purpose": "Shared layout indicators across nav and mode switchers." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Optical Ice Primary CTA",
+      "kind": "button",
+      "refersTo": "button-primary-light",
+      "description": "High-contrast primary call-to-action button used across Obsidian dark canvases.",
+      "html": "<button class=\"ds-btn-primary\">EXPLORE 100+ COMPONENTS</button>",
+      "css": ".ds-btn-primary { background: #F2F2F2; color: #000000; border-radius: 4px; padding: 8px 16px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; border: none; cursor: pointer; transition: background 0.16s ease; } .ds-btn-primary:hover { background: #FFFFFF; } .ds-btn-primary:focus-visible { outline: 2px solid #0038FF; outline-offset: 2px; } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Cobalt Mode Switcher",
+      "kind": "chip",
+      "refersTo": "button-cobalt",
+      "description": "Active tab and filter indicator using Cobalt Pulse focus fill.",
+      "html": "<button class=\"ds-btn-cobalt\">[ LIVE ]</button>",
+      "css": ".ds-btn-cobalt { background: #0038FF; color: #F2F2F2; border-radius: 3px; padding: 6px 14px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.06em; border: none; cursor: pointer; transition: opacity 0.16s ease; } .ds-btn-cobalt:hover { opacity: 0.9; } .ds-btn-cobalt:focus-visible { outline: 2px solid #75B8FF; outline-offset: 2px; } .ds-btn-cobalt:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "HUD Control Trigger",
+      "kind": "button",
+      "refersTo": "hud-control",
+      "description": "Secondary obsidian button framed by a crisp 1px hairline border.",
+      "html": "<button class=\"ds-btn-hud\">[ QUICK PEEK ]</button>",
+      "css": ".ds-btn-hud { background: #0A1010; color: #F2F2F2; border: 1px solid rgba(242, 242, 242, 0.16); border-radius: 3px; padding: 6px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: 0.06em; cursor: pointer; transition: border-color 0.16s ease; } .ds-btn-hud:hover { border-color: rgba(242, 242, 242, 0.36); } .ds-btn-hud:focus-visible { outline: 2px solid #0038FF; outline-offset: 2px; } .ds-btn-hud:active { background: #11181B; }"
+    },
+    {
+      "name": "Verified Specimen Card",
+      "kind": "card",
+      "refersTo": "specimen-card",
+      "description": "Explorer specimen container housing an interactive preview and telemetry actions.",
+      "html": "<div class=\"ds-card\"><span class=\"ds-dot\"></span><div>PARTICLE BUTTON</div></div>",
+      "css": ".ds-card { background: #0A1010; color: #F2F2F2; border: 1px solid rgba(242, 242, 242, 0.13); border-radius: 4px; padding: 16px; display: flex; align-items: center; gap: 10px; font-family: 'Encode Sans', sans-serif; } .ds-dot { width: 6px; height: 6px; border-radius: 9999px; background: #FF3B30; display: inline-block; }"
+    },
+    {
+      "name": "Command Filter Input",
+      "kind": "input",
+      "refersTo": "hud-control",
+      "description": "Search field inside Explorer sidebars and Command Palette modal.",
+      "html": "<input class=\"ds-input\" placeholder=\"Search specimens...\" />",
+      "css": ".ds-input { background: #000000; color: #F2F2F2; border: 1px solid rgba(242, 242, 242, 0.14); border-radius: 3px; padding: 8px 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; outline: none; transition: border-color 0.16s ease; } .ds-input:focus { border-color: #0038FF; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Optical Instrument Grid",
+    "overview": "Tessera presents React primitives, WebGL shaders, and curated design references inside a high-precision optical apparatus rather than a generic SaaS marketplace. The primary canvas establishes deep nocturnal obsidian clarity (#000000) layered over atmospheric botanical plates and 22x10 beveled glass tiles that respond spatially and sonically to cursor motion.\n\nEvery structural boundary relies on crisp 1px architectural hairlines, bracketed monospaced telemetry labels ([ 01 ], [ EXPLORE ]), and disciplined typography in Encode Sans paired with JetBrains Mono. Interactive components preserve their authentic upstream implementations, isolated stages, and exact licensing metadata without synthetic decoration or decorative bloat.",
+    "keyCharacteristics": [
+      "Dark-first Optical Obsidian canvas (#000000) with a high-contrast Optical Daylight alternative (#F2F4F7).",
+      "Shared 1px hairline grids dividing chapters, specification tables, and taxonomy cells.",
+      "Single restrained Electric Cobalt (#0038FF) active focus accent and Crimson (#FF3B30) live registry status dot.",
+      "Self-hosted variable Encode Sans display/body copy paired with JetBrains Mono HUD coordinates."
+    ],
+    "rules": [
+      {
+        "name": "The Single Cobalt Rule",
+        "body": "Keep interactive emphasis concentrated on one Cobalt Pulse tab or CTA per view alongside neutral obsidian hairlines; never stack multi-hue purple/pink gradients across platform chrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Boundary Rule",
+        "body": "Prefer 1px borders (rgba(242, 242, 242, 0.13)) and subtle tonal steps (#000000 -> #0A1010 -> #11181B) over soft rounded shadow cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use --accent-on-primary whenever pairing text inside bg-[var(--accent-primary)] so both Obsidian dark (#F2F2F2 / #000000) and Daylight light (#0038FF / #FFFFFF) preserve full legibility.",
+      "Do isolate original upstream React, CSS, and Three.js implementations behind error boundaries and explicit MIT/reference attribution.",
+      "Do honor prefers-reduced-motion via MotionConfig reducedMotion=\"user\" and keep opt-in Web Audio playback silent until hovered/toggled intentionally."
+    ],
+    "donts": [
+      "Don't apply soft 16px-24px bubble corners or macOS traffic-light dots to Tessera platform panels and modals.",
+      "Don't re-introduce pink/lavender legacy tokens (#FF7EB3, #5B5CE2) or synthesize fake implementations in place of real inspected component source code.",
+      "Don't allow top navigation bracket labels or filter selects to wrap across lines (whitespace-nowrap shrink-0)."
+    ]
+  }
+}

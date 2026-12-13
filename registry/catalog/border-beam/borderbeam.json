@@ -1,0 +1,32 @@
+{
+  "id": "border-beam--borderbeam",
+  "slug": "borderbeam",
+  "name": "BorderBeam",
+  "category": "UI Components",
+  "sourceWebsite": "https://beam.jakubantalik.com",
+  "sourceSlug": "border-beam",
+  "author": "Jakub Antalik",
+  "sourceUrl": "https://github.com/Jakubantalik/Libraries.dev/blob/main/packages/border-beam/src/BorderBeam.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:Jakubantalik/Libraries.dev/packages/border-beam/src/BorderBeam.tsx",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "BorderBeam imported verbatim from https://beam.jakubantalik.com.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/border-beam/borderbeam/BorderBeam.tsx",
+      "targetPath": "packages/border-beam/src/BorderBeam.tsx",
+      "type": "registry:component",
+      "sha256": "a05bd54e86fb65357d30c391aad77f3d9326154c2670532865988e0192bf1959",
+      "bytes": 14192
+    }
+  ],
+  "ingestedAt": "2026-12-11T05:07:09.699Z"
+}

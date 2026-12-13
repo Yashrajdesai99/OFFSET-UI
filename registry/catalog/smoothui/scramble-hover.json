@@ -1,0 +1,32 @@
+{
+  "id": "smoothui--scramble-hover",
+  "slug": "scramble-hover",
+  "name": "Scramble Hover",
+  "category": "UI Components",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/scramble-hover",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A ScrambleHover component for SmoothUI.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/scramble-hover/index.tsx",
+      "targetPath": "components/smoothui/scramble-hover/index.tsx",
+      "type": "registry:ui",
+      "sha256": "db53bd60abab3317e036bd2ccf3a38c00695de69011cb17ee13d0600bb4f3e88",
+      "bytes": 3194
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:39.568Z"
+}

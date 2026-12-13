@@ -1,0 +1,18 @@
+{
+  "id": "animate-ui--animate-ui-primitives",
+  "slug": "animate-ui-primitives",
+  "name": "Animate UI Animated Primitives",
+  "category": "Motion & Transitions",
+  "sourceId": "animate-ui",
+  "sourceWebsite": "https://animate-ui.com",
+  "author": "imskyleen",
+  "referenceUrl": "https://github.com/imskyleen/animate-ui",
+  "externalDemoUrl": "https://animate-ui.com",
+  "designDescription": "Animated drop-in primitives for Radix UI, Base UI, and React Aria.",
+  "screenshotOrPreviewNote": "MIT + Commons Clause prohibits mirroring as a competing component kit; install directly via @animate-ui/cli.",
+  "license": "MIT + Commons Clause",
+  "attribution": "imskyleen (https://animate-ui.com)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:37.467Z"
+}

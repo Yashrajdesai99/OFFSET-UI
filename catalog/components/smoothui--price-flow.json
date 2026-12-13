@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "smoothui--price-flow",
+  "slug": "price-flow",
+  "name": "Price Flow",
+  "category": "UI Components",
+  "sourceId": "smoothui",
+  "sourceWebsite": "https://smoothui.dev",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @smoothui/price-flow",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/smoothui/price-flow/index.tsx",
+      "targetPath": "components/smoothui/price-flow/index.tsx",
+      "type": "registry:ui",
+      "sha256": "56159dcd31f3b680cc9c21db7533a5f9c87a3f3a08d33ae31dc574d9f936709f",
+      "bytes": 3685
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A PriceFlow component for SmoothUI.",
+  "importedAt": "2026-12-11T06:28:41.569Z"
+}

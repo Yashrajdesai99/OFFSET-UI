@@ -1,0 +1,36 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "kokonutui--bento-grid",
+  "slug": "bento-grid",
+  "name": "Bento Grid",
+  "category": "Cards",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/bento-grid.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/bento-grid",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/bento-grid/bento-grid.tsx",
+      "targetPath": "components/kokonutui/bento-grid.tsx",
+      "type": "registry:component",
+      "sha256": "02ae32d79145f781b4580b9101fa6eab1fc3ab8ed0207fc2165bb6ef800a7f51",
+      "bytes": 55663
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Widget Grid",
+  "importedAt": "2026-12-11T06:28:39.324Z"
+}

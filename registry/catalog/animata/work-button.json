@@ -1,0 +1,32 @@
+{
+  "id": "animata--work-button",
+  "slug": "work-button",
+  "name": "Work Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://animata.design",
+  "sourceSlug": "animata",
+  "author": "codse",
+  "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/work-button.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:codse/animata/animata/button/work-button.tsx",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Work Button imported verbatim from https://animata.design.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/animata/work-button/work-button.tsx",
+      "targetPath": "animata/button/work-button.tsx",
+      "type": "registry:component",
+      "sha256": "b64270c2769920dcb7f22287dcb000b2edc41a73abd109c7945e696a579767e1",
+      "bytes": 665
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:06:07.542Z"
+}

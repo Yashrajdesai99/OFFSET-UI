@@ -1,0 +1,32 @@
+{
+  "id": "originkit--bloom-wave-text",
+  "slug": "bloom-wave-text",
+  "name": "Bloom Wave Interactive Text",
+  "category": "Text Animations",
+  "sourceWebsite": "https://originkit.dev",
+  "sourceSlug": "originkit",
+  "author": "OriginKit",
+  "sourceUrl": "https://originkit.dev",
+  "ingestionType": "manual-import",
+  "installReference": "npx originkit add bloom-wave-text",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "Custom OriginKit (Authorized Local)",
+  "licenseStatus": "unverified",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Interactive text shader/typography bloom ripple responding to cursor hover.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/originkit/bloom-wave-text/bloom-wave-text.tsx",
+      "targetPath": "src/components/originkit/bloom-wave-text.tsx",
+      "type": "registry:component",
+      "sha256": "819e22c9de883c120ce68fdc0125632fdc4ed67ee11f07be17f20dcf2837529c",
+      "bytes": 54417
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:51.914Z"
+}

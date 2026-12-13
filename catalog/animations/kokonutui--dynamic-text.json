@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "kokonutui--dynamic-text",
+  "slug": "dynamic-text",
+  "name": "Dynamic Text",
+  "category": "Text Animations",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/dynamic-text.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/dynamic-text",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/dynamic-text/dynamic-text.tsx",
+      "targetPath": "components/kokonutui/dynamic-text.tsx",
+      "type": "registry:component",
+      "sha256": "3d52989115bd7578acb29b8a54c3956f18585dd5d8718f883a6b4529628fe3eb",
+      "bytes": 26635
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Dynamic Text. Morphing text where letters are physical",
+  "importedAt": "2026-12-11T06:28:39.468Z"
+}

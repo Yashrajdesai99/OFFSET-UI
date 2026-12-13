@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "originkit--qr-code-assemble",
+  "slug": "qr-code-assemble",
+  "name": "Particle QR Code Assemble",
+  "category": "Motion & Transitions",
+  "sourceId": "originkit",
+  "sourceWebsite": "https://originkit.dev",
+  "author": "OriginKit",
+  "sourceUrl": "https://originkit.dev",
+  "distributionMethod": "manual-import",
+  "installCommand": "npx originkit add qr-code-assemble",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "Custom OriginKit (Authorized Local)",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/originkit/qr-code-assemble/qr-code-assemble.tsx",
+      "targetPath": "src/components/originkit/qr-code-assemble.tsx",
+      "type": "registry:component",
+      "sha256": "fa6c8751ffc78191747f9ac848c587c2a8f33eaa5e6ef4d070ff2fafb1da21ee",
+      "bytes": 46712
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Scannable QR matrix whose modules animate along curved trajectories into place.",
+  "importedAt": "2026-12-11T06:28:40.628Z"
+}

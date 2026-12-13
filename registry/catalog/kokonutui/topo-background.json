@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--topo-background",
+  "slug": "topo-background",
+  "name": "Topo Background",
+  "category": "Background Effects",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/topo-background.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/topo-background",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Topo Background",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/topo-background/topo-background.tsx",
+      "targetPath": "components/kokonutui/topo-background.tsx",
+      "type": "registry:component",
+      "sha256": "e4a84c8fec4fa0a9a4899e8baae34eb1e999699423a6565b06798bd4a158cd6e",
+      "bytes": 22526
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:40.333Z"
+}

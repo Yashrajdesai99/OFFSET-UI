@@ -1,0 +1,36 @@
+{
+  "id": "smoothui--scrollable-card-stack",
+  "slug": "scrollable-card-stack",
+  "name": "Scrollable Card Stack",
+  "category": "Cards",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/scrollable-card-stack",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/tokens.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A ScrollableCardStack component for SmoothUI.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/scrollable-card-stack/index.tsx",
+      "targetPath": "components/smoothui/scrollable-card-stack/index.tsx",
+      "type": "registry:ui",
+      "sha256": "fa7854440b73c898d059897ef5ee550a44921b32f075e9f71aa05cbc18199d35",
+      "bytes": 16838
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:38.619Z"
+}

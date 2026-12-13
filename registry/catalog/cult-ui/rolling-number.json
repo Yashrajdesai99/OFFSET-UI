@@ -1,0 +1,34 @@
+{
+  "id": "cult-ui--rolling-number",
+  "slug": "rolling-number",
+  "name": "Rolling Number",
+  "category": "UI Components",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "cult-ui",
+  "sourceUrl": "https://www.cult-ui.com/r/rolling-number.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @cult-ui/rolling-number",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Number component with smooth counting animations and customizable formatting",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/rolling-number/rolling-number.tsx",
+      "targetPath": "registry/default/ui/rolling-number.tsx",
+      "type": "registry:ui",
+      "sha256": "baca6e6acf2a71334bd865218a44fe941cf7a786dd9fe95706253f9d7ebab39e",
+      "bytes": 1131
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:41.739Z"
+}

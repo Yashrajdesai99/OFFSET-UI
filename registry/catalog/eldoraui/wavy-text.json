@@ -1,0 +1,36 @@
+{
+  "id": "eldoraui--wavy-text",
+  "slug": "wavy-text",
+  "name": "wavy-text",
+  "category": "Text Animations",
+  "sourceWebsite": "https://eldoraui.site",
+  "sourceSlug": "eldoraui",
+  "author": "eldoraui",
+  "sourceUrl": "https://eldoraui.site/r/wavy-text.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://eldoraui.site/r/wavy-text.json",
+  "framework": "React",
+  "dependencies": [
+    "clsx",
+    "motion",
+    "react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A wavy text component.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/eldoraui/wavy-text/wavy-text.tsx",
+      "targetPath": "registry/eldoraui/wavy-text.tsx",
+      "type": "registry:ui",
+      "sha256": "b336eb5402f6b8f66e13a307b4cd4539854fe869de114ef4f8d4b781de72e6eb",
+      "bytes": 1192
+    }
+  ],
+  "ingestedAt": "2026-12-11T05:07:05.806Z"
+}

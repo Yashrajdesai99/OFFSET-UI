@@ -1,0 +1,34 @@
+{
+  "id": "kokonutui--currency-transfer",
+  "slug": "currency-transfer",
+  "name": "Currency Transfer",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/currency-transfer.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/currency-transfer",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Currency Transfer",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/currency-transfer/currency-transfer.tsx",
+      "targetPath": "components/kokonutui/currency-transfer.tsx",
+      "type": "registry:component",
+      "sha256": "8cda3fb75095432ec3f9bae0aced38e45a669803d6a1134ba93e533c20639309",
+      "bytes": 20745
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:40.782Z"
+}

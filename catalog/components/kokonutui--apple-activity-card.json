@@ -1,0 +1,35 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "kokonutui--apple-activity-card",
+  "slug": "apple-activity-card",
+  "name": "Apple Activity Card",
+  "category": "Cards",
+  "sourceId": "kokonutui",
+  "sourceWebsite": "https://kokonutui.com",
+  "author": "@kokonutui",
+  "sourceUrl": "https://kokonutui.com/r/apple-activity-card.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @kokonutui/apple-activity-card",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react, Three.js",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/kokonutui/apple-activity-card/apple-activity-card.tsx",
+      "targetPath": "components/kokonutui/apple-activity-card.tsx",
+      "type": "registry:component",
+      "sha256": "756489bca154c48ce16d79e0fda0c5e36bd0d52b49438108add188ee9df3cc88",
+      "bytes": 15801
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Apple Activity Card",
+  "importedAt": "2026-12-11T06:28:39.183Z"
+}

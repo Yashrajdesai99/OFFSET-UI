@@ -1,0 +1,39 @@
+{
+  "id": "smoothui--cta-2",
+  "slug": "cta-2",
+  "name": "Cta 2",
+  "category": "UI Components",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/cta-2",
+  "framework": "React",
+  "dependencies": [
+    "@/components",
+    "@/lib",
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/smooth-button.json",
+    "https://smoothui.dev/r/data.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Split layout CTA block with text and illustration",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/cta-2/index.tsx",
+      "targetPath": "components/smoothui/cta-2/index.tsx",
+      "type": "registry:block",
+      "sha256": "7544658151c358d816e9044bd8060176a33be159dddd106d81956b3353727bda",
+      "bytes": 2684
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:02:09.250Z"
+}

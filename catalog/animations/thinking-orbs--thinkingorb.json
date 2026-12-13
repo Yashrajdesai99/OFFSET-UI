@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "thinking-orbs--thinkingorb",
+  "slug": "thinkingorb",
+  "name": "ThinkingOrb",
+  "category": "Background Effects",
+  "sourceId": "thinking-orbs",
+  "sourceWebsite": "https://orbs.jakubantalik.com",
+  "author": "Jakub Antalik",
+  "sourceUrl": "https://github.com/Jakubantalik/Libraries.dev/blob/main/packages/thinking-orbs/src/ThinkingOrb.tsx",
+  "distributionMethod": "github-repo",
+  "installCommand": "github:Jakubantalik/Libraries.dev/packages/thinking-orbs/src/ThinkingOrb.tsx",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/thinking-orbs/thinkingorb/ThinkingOrb.tsx",
+      "targetPath": "packages/thinking-orbs/src/ThinkingOrb.tsx",
+      "type": "registry:component",
+      "sha256": "1c0bdc43869d2758919876f603b19f254e062c275e3869575d6660ec4f2f1bd0",
+      "bytes": 5765
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "ThinkingOrb imported verbatim from https://orbs.jakubantalik.com.",
+  "importedAt": "2026-12-11T06:28:41.834Z"
+}

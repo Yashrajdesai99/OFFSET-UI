@@ -1,0 +1,38 @@
+{
+  "id": "kokonutui--particle-button",
+  "slug": "particle-button",
+  "name": "Particle Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/particle-button.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/particle-button",
+  "framework": "React",
+  "dependencies": [
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "animationLibrary": "motion/react, CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Particle Button",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/particle-button/particle-button.tsx",
+      "targetPath": "components/kokonutui/particle-button.tsx",
+      "type": "registry:component",
+      "sha256": "7aa524b753840de287415d00f8db60b51f04d8397769732aae16dce8f7b46ef7",
+      "bytes": 15130
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:52.848Z"
+}

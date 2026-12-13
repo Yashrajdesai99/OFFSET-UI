@@ -1,0 +1,13 @@
+{
+  "id": "animate-ui",
+  "name": "Animate UI",
+  "website": "https://animate-ui.com",
+  "recordKind": "design-reference",
+  "distributionMethod": "shadcn-registry",
+  "registryUrl": "https://animate-ui.com/r/registry.json",
+  "githubRepo": "imskyleen/animate-ui",
+  "authRequired": false,
+  "license": "MIT + Commons Clause",
+  "redistributionAllowed": false,
+  "notes": "Commons Clause prohibits mirroring as a competing UI kit."
+}

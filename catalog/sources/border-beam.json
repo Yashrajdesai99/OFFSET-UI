@@ -1,0 +1,12 @@
+{
+  "id": "border-beam",
+  "name": "Border Beam",
+  "website": "https://beam.jakubantalik.com",
+  "recordKind": "installable-component",
+  "distributionMethod": "github-repo",
+  "githubRepo": "Jakubantalik/Libraries.dev",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Verified MIT license."
+}

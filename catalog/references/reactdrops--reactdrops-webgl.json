@@ -1,0 +1,18 @@
+{
+  "id": "reactdrops--reactdrops-webgl",
+  "slug": "reactdrops-webgl",
+  "name": "ReactDrops",
+  "category": "3D Components",
+  "sourceId": "reactdrops",
+  "sourceWebsite": "https://reactdrops.dev",
+  "author": "@_crisjav",
+  "referenceUrl": "https://reactdrops.dev",
+  "externalDemoUrl": "https://reactdrops.dev",
+  "designDescription": "Advanced React/WebGL components (Reference Only — redistribution restricted).",
+  "screenshotOrPreviewNote": "Source-available React/WebGL components (ReactDrops Component License 1.0).",
+  "license": "ReactDrops Component License 1.0",
+  "attribution": "@_crisjav (https://reactdrops.dev)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:40.782Z"
+}

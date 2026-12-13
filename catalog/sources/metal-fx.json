@@ -1,0 +1,12 @@
+{
+  "id": "metal-fx",
+  "name": "Liquid Metal FX",
+  "website": "https://metal.jakubantalik.com",
+  "recordKind": "installable-component",
+  "distributionMethod": "github-repo",
+  "githubRepo": "Jakubantalik/metal-fx",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Verified MIT license."
+}

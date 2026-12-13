@@ -1,0 +1,36 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "cult-ui--direction-aware-tabs",
+  "slug": "direction-aware-tabs",
+  "name": "Direction Aware Tabs",
+  "category": "Navigation",
+  "sourceId": "cult-ui",
+  "sourceWebsite": "https://cult-ui.com",
+  "author": "nolly-studio",
+  "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/direction-aware-tabs.tsx",
+  "distributionMethod": "github-repo",
+  "installCommand": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/direction-aware-tabs.tsx",
+  "framework": "React",
+  "dependencies": [
+    "motion",
+    "react-use-measure"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/cult-ui/direction-aware-tabs/direction-aware-tabs.tsx",
+      "targetPath": "apps/www/registry/default/ui/direction-aware-tabs.tsx",
+      "type": "registry:component",
+      "sha256": "e0fd337557453325a9cfcd25c803aa5aa57d137ebccbe12658415c7162c6a260",
+      "bytes": 4091
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Direction Aware Tabs imported verbatim from https://cult-ui.com.",
+  "importedAt": "2026-12-11T06:28:37.942Z"
+}

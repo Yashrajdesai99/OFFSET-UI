@@ -1,0 +1,12 @@
+{
+  "id": "coss-ui",
+  "name": "coss.com/ui",
+  "website": "https://coss.com/ui",
+  "recordKind": "installable-component",
+  "distributionMethod": "shadcn-registry",
+  "registryUrl": "https://coss.com/ui/r/registry.json",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Public @coss UI primitives registry."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--flow-field",
+  "slug": "flow-field",
+  "name": "Flow Field",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/flow-field.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/flow-field",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Wind. Streamlines that part around the cursor, swirl in its wake and scatter on click.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/flow-field/flow-field.tsx",
+      "targetPath": "components/kokonutui/flow-field.tsx",
+      "type": "registry:component",
+      "sha256": "b80fa13dcf9b8db783395ef304f31c8c9cbb91911cfa03bb65d2f16b444e7bec",
+      "bytes": 24055
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:40.038Z"
+}

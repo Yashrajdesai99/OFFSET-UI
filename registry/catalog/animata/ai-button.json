@@ -1,0 +1,37 @@
+{
+  "id": "animata--ai-button",
+  "slug": "ai-button",
+  "name": "Ai Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://animata.design",
+  "sourceSlug": "animata",
+  "author": "codse",
+  "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/ai-button.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:codse/animata/animata/button/ai-button.tsx",
+  "framework": "React",
+  "dependencies": [
+    "@tsparticles/engine",
+    "@tsparticles/react",
+    "lucide-react",
+    "tsparticles"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Ai Button imported verbatim from https://animata.design.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/animata/ai-button/ai-button.tsx",
+      "targetPath": "animata/button/ai-button.tsx",
+      "type": "registry:component",
+      "sha256": "1bb014e8e692bf2b7641e29ae5f6b1ad79eedc031f19079395926fc5ce999509",
+      "bytes": 4296
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:06:06.429Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "originkit--status-dot-picker",
+  "slug": "status-dot-picker",
+  "name": "Morphing Status Dot Picker",
+  "category": "Navigation",
+  "sourceWebsite": "https://originkit.dev",
+  "sourceSlug": "originkit",
+  "author": "OriginKit",
+  "sourceUrl": "https://originkit.dev",
+  "ingestionType": "manual-import",
+  "installReference": "npx originkit add status-dot-picker",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "Three.js",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "Custom OriginKit (Authorized Local)",
+  "licenseStatus": "unverified",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Avatar status indicator morphing smoothly into a three-button presence pill on hover.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/originkit/status-dot-picker/status-dot-picker.tsx",
+      "targetPath": "src/components/originkit/status-dot-picker.tsx",
+      "type": "registry:component",
+      "sha256": "e35fa8bd84b4c19fd5455af30e5482b3722c530618e249189348649268e2483a",
+      "bytes": 41097
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:51.115Z"
+}

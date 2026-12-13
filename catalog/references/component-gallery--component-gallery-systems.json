@@ -1,0 +1,18 @@
+{
+  "id": "component-gallery--component-gallery-systems",
+  "slug": "component-gallery-systems",
+  "name": "The Component Gallery",
+  "category": "Design Inspiration",
+  "sourceId": "component-gallery",
+  "sourceWebsite": "https://component.gallery",
+  "author": "Iain Bean",
+  "referenceUrl": "https://component.gallery",
+  "externalDemoUrl": "https://component.gallery",
+  "designDescription": "Reference index of UI patterns across 95+ design systems.",
+  "screenshotOrPreviewNote": "Pattern comparison across 95+ public design systems.",
+  "license": "All Rights Reserved",
+  "attribution": "Iain Bean (https://component.gallery)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:37.737Z"
+}

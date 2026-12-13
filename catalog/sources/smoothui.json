@@ -1,0 +1,13 @@
+{
+  "id": "smoothui",
+  "name": "SmoothUI",
+  "website": "https://smoothui.dev",
+  "recordKind": "installable-component",
+  "distributionMethod": "shadcn-registry",
+  "registryUrl": "https://smoothui.dev/r/registry.json",
+  "githubRepo": "educlopez/smoothui",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Verified MIT license and public shadcn registry."
+}

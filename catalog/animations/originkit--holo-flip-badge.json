@@ -1,0 +1,33 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "animations",
+  "id": "originkit--holo-flip-badge",
+  "slug": "holo-flip-badge",
+  "name": "Holo Flip Trading Badge",
+  "category": "3D Components",
+  "sourceId": "originkit",
+  "sourceWebsite": "https://originkit.dev",
+  "author": "OriginKit",
+  "sourceUrl": "https://originkit.dev",
+  "distributionMethod": "manual-import",
+  "installCommand": "npx originkit add holo-flip-badge",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "Custom OriginKit (Authorized Local)",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/originkit/holo-flip-badge/holo-flip-badge.tsx",
+      "targetPath": "src/components/originkit/holo-flip-badge.tsx",
+      "type": "registry:component",
+      "sha256": "43bb0da5fbb9dff497ecc374f476c9c66d9a420c654b520ae10abb8dbb4682c4",
+      "bytes": 54065
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "3D trading card hanging from a wire with pointer tilt and click-to-flip holographic back.",
+  "importedAt": "2026-12-11T06:28:40.552Z"
+}

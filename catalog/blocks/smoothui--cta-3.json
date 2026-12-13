@@ -1,0 +1,38 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "blocks",
+  "id": "smoothui--cta-3",
+  "slug": "cta-3",
+  "name": "Cta 3",
+  "category": "UI Components",
+  "sourceId": "smoothui",
+  "sourceWebsite": "https://smoothui.dev",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @smoothui/cta-3",
+  "framework": "React",
+  "dependencies": [
+    "@/components",
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/smooth-button.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/smoothui/cta-3/index.tsx",
+      "targetPath": "components/smoothui/cta-3/index.tsx",
+      "type": "registry:block",
+      "sha256": "1417e5d60bbaccb9ff2b2eb7c13b584092f7527d5ff376b640dc67929fa3b42b",
+      "bytes": 1542
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Compact banner CTA block",
+  "importedAt": "2026-12-11T06:28:41.164Z"
+}

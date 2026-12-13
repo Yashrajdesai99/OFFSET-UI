@@ -1,0 +1,32 @@
+{
+  "id": "cult-ui--lightboard",
+  "slug": "lightboard",
+  "name": "Lightboard",
+  "category": "UI Components",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "cult-ui",
+  "sourceUrl": "https://www.cult-ui.com/r/lightboard.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @cult-ui/lightboard",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Interactive lightboard component with customizable grid and lighting effects",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/lightboard/lightboard.tsx",
+      "targetPath": "registry/default/ui/lightboard.tsx",
+      "type": "registry:ui",
+      "sha256": "8e907af4245d45b0e9ba9f70e215b0b7c3af6a144b3f6316f3434e8be36039d5",
+      "bytes": 19171
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:41.636Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "cult-ui--morph-surface",
+  "slug": "morph-surface",
+  "name": "Morph Surface",
+  "category": "Motion & Transitions",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "nolly-studio",
+  "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/morph-surface.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/morph-surface.tsx",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Morph Surface imported verbatim from https://cult-ui.com.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/morph-surface/morph-surface.tsx",
+      "targetPath": "apps/www/registry/default/ui/morph-surface.tsx",
+      "type": "registry:component",
+      "sha256": "f8ab774c836382307e1a298ff21398718489cbf21d29e77e7344d240dc58ebc9",
+      "bytes": 17039
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:06:03.613Z"
+}

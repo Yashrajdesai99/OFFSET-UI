@@ -1,0 +1,18 @@
+{
+  "id": "skiper-ui--skiper-ui-registry",
+  "slug": "skiper-ui-registry",
+  "name": "Skiper UI Registry",
+  "category": "UI Components",
+  "sourceId": "skiper-ui",
+  "sourceWebsite": "https://skiper-ui.com",
+  "author": "gxuri",
+  "referenceUrl": "https://skiper-ui.com",
+  "externalDemoUrl": "https://skiper-ui.com",
+  "designDescription": "Interaction-heavy animated components, dynamic islands, and cursor trails.",
+  "screenshotOrPreviewNote": "Free & token-gated Pro registry via npx shadcn add @skiper-ui/<name>.",
+  "license": "Commercial Free/Pro Registry",
+  "attribution": "gxuri (https://skiper-ui.com)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:40.786Z"
+}

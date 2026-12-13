@@ -1,0 +1,46 @@
+{
+  "id": "smoothui--header-1",
+  "slug": "header-1",
+  "name": "Header 1",
+  "category": "Navigation",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/header-1",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/smooth-button.json",
+    "https://smoothui.dev/r/shared.json",
+    "https://smoothui.dev/r/tokens.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Modern header block with navigation and mobile menu",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/header-1/index.tsx",
+      "targetPath": "components/smoothui/header-1/index.tsx",
+      "type": "registry:block",
+      "sha256": "5134c508d21789b7fcad8d5cfb4ca98d31d42eb2f3b4900f32dfe100b97b37f9",
+      "bytes": 5573
+    },
+    {
+      "relativePath": "registry/original/smoothui/header-1/hero-grid.module.css",
+      "targetPath": "components/smoothui/header-1/hero-grid.module.css",
+      "type": "registry:block",
+      "sha256": "91f68e607ba4824c83b7bc240f7549c400b86ce9a15ba829e630263e5017582b",
+      "bytes": 1473
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:57.657Z"
+}

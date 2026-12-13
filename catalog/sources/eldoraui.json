@@ -1,0 +1,13 @@
+{
+  "id": "eldoraui",
+  "name": "Eldora UI",
+  "website": "https://www.eldoraui.site",
+  "recordKind": "installable-component",
+  "distributionMethod": "shadcn-registry",
+  "registryUrl": "https://www.eldoraui.site/r/registry.json",
+  "githubRepo": "karthikmudunuri/eldoraui",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Verified MIT license and public shadcn registry JSON."
+}

@@ -1,0 +1,37 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "blocks",
+  "id": "smoothui--cta-1",
+  "slug": "cta-1",
+  "name": "Cta 1",
+  "category": "Background Effects",
+  "sourceId": "smoothui",
+  "sourceWebsite": "https://smoothui.dev",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add @smoothui/cta-1",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "https://smoothui.dev/r/smooth-button.json"
+  ],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/smoothui/cta-1/index.tsx",
+      "targetPath": "components/smoothui/cta-1/index.tsx",
+      "type": "registry:block",
+      "sha256": "276890143728beb55893ea76830419fce645611b7ad6e3859c7097727a4d4ce7",
+      "bytes": 1936
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Centered CTA block with radial glow background",
+  "importedAt": "2026-12-11T06:28:41.070Z"
+}

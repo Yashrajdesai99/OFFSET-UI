@@ -1,0 +1,18 @@
+{
+  "id": "hover-dev--hover-dev-motion-kit",
+  "slug": "hover-dev-motion-kit",
+  "name": "Hover.dev Motion Components",
+  "category": "Motion & Transitions",
+  "sourceId": "hover-dev",
+  "sourceWebsite": "https://hover.dev",
+  "author": "Tom Is Loading (Hover.dev)",
+  "referenceUrl": "https://hover.dev/components",
+  "externalDemoUrl": "https://hover.dev",
+  "designDescription": "Interactive React, Tailwind CSS, and Framer Motion components and SaaS templates.",
+  "screenshotOrPreviewNote": "Free subset and commercial Pro library available directly at hover.dev.",
+  "license": "Commercial / Proprietary Pro",
+  "attribution": "Tom Is Loading (Hover.dev) (https://hover.dev)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:38.864Z"
+}

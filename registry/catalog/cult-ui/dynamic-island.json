@@ -1,0 +1,34 @@
+{
+  "id": "cult-ui--dynamic-island",
+  "slug": "dynamic-island",
+  "name": "Dynamic Island",
+  "category": "Motion & Transitions",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "nolly-studio",
+  "sourceUrl": "https://github.com/nolly-studio/cult-ui/blob/main/apps/www/registry/default/ui/dynamic-island.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:nolly-studio/cult-ui/apps/www/registry/default/ui/dynamic-island.tsx",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Dynamic Island imported verbatim from https://cult-ui.com.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/dynamic-island/dynamic-island.tsx",
+      "targetPath": "apps/www/registry/default/ui/dynamic-island.tsx",
+      "type": "registry:component",
+      "sha256": "689da225bf220b36aeb277223c384aecc328ff2a268a4f13e1d9c17aef3b8e51",
+      "bytes": 12536
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:06:03.071Z"
+}

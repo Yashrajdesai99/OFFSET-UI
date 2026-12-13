@@ -1,0 +1,34 @@
+{
+  "id": "animata--slide-arrow-button",
+  "slug": "slide-arrow-button",
+  "name": "Slide Arrow Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://animata.design",
+  "sourceSlug": "animata",
+  "author": "codse",
+  "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/slide-arrow-button.tsx",
+  "ingestionType": "github-repo",
+  "installReference": "github:codse/animata/animata/button/slide-arrow-button.tsx",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Slide Arrow Button imported verbatim from https://animata.design.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/animata/slide-arrow-button/slide-arrow-button.tsx",
+      "targetPath": "animata/button/slide-arrow-button.tsx",
+      "type": "registry:component",
+      "sha256": "7bc00fbc63fce55d39144d3dbac752aca0285d97a865687230198d91d3db2582",
+      "bytes": 1289
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:06:07.146Z"
+}

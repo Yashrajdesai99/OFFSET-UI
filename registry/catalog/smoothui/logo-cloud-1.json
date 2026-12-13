@@ -1,0 +1,34 @@
+{
+  "id": "smoothui--logo-cloud-1",
+  "slug": "logo-cloud-1",
+  "name": "Logo Cloud 1",
+  "category": "Website Sections",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/logo-cloud-1",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [
+    "https://smoothui.dev/r/shared.json"
+  ],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Simple logo cloud block with grid layout",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/logo-cloud-1/index.tsx",
+      "targetPath": "components/smoothui/logo-cloud-1/index.tsx",
+      "type": "registry:block",
+      "sha256": "3c4056dd7b6ff9ad0f78f99762f547128abe9ba08e9a3e96962a615532775dff",
+      "bytes": 1604
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:58.148Z"
+}

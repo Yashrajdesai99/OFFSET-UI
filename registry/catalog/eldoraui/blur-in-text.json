@@ -1,0 +1,36 @@
+{
+  "id": "eldoraui--blur-in-text",
+  "slug": "blur-in-text",
+  "name": "blur-in-text",
+  "category": "Text Animations",
+  "sourceWebsite": "https://eldoraui.site",
+  "sourceSlug": "eldoraui",
+  "author": "eldoraui",
+  "sourceUrl": "https://eldoraui.site/r/blur-in-text.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://eldoraui.site/r/blur-in-text.json",
+  "framework": "React",
+  "dependencies": [
+    "clsx",
+    "motion",
+    "react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A blur in text component.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/eldoraui/blur-in-text/blur-in-text.tsx",
+      "targetPath": "registry/eldoraui/blur-in-text.tsx",
+      "type": "registry:ui",
+      "sha256": "acfa7547187a6566b7940a63486c680800109d21a664e17e289c84ab969a2edf",
+      "bytes": 808
+    }
+  ],
+  "ingestedAt": "2026-12-11T05:07:05.547Z"
+}

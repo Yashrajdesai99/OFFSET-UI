@@ -1,0 +1,18 @@
+{
+  "id": "21st-dev--21st-dev-registry",
+  "slug": "21st-dev-registry",
+  "name": "21st.dev Community Registry",
+  "category": "UI Components",
+  "sourceId": "21st-dev",
+  "sourceWebsite": "https://21st.dev",
+  "author": "21st.dev Community",
+  "referenceUrl": "https://21st.dev/community/components",
+  "externalDemoUrl": "https://21st.dev",
+  "designDescription": "Open-source npm for design engineers and community shadcn registry marketplace.",
+  "screenshotOrPreviewNote": "Community marketplace of React components with live sandboxes and AI prompt copy.",
+  "license": "MIT (tooling) / Per-Author Components",
+  "attribution": "21st.dev Community (https://21st.dev)",
+  "recordKind": "design-reference",
+  "verificationStatus": "Reference Only",
+  "recordedAt": "2026-12-11T06:28:36.901Z"
+}

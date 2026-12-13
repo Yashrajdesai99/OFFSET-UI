@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--liquid-slider",
+  "slug": "liquid-slider",
+  "name": "Liquid Slider",
+  "category": "UI Components",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/liquid-slider.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/liquid-slider",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Liquid Slider",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/liquid-slider/liquid-slider.tsx",
+      "targetPath": "components/kokonutui/liquid-slider.tsx",
+      "type": "registry:component",
+      "sha256": "004893db99ac8c3349362d88f8aea893b7d88ed2234991bff0b8923ef6e12eb5",
+      "bytes": 21193
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:39.455Z"
+}

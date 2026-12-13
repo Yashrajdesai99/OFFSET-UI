@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--shape-hero",
+  "slug": "shape-hero",
+  "name": "Shape Hero",
+  "category": "Hero Sections",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/shape-hero.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/shape-hero",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Shape Hero",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/shape-hero/shape-hero.tsx",
+      "targetPath": "components/kokonutui/shape-hero.tsx",
+      "type": "registry:component",
+      "sha256": "fc45470265160c6f38d73fe58b65ee468913d2d07681f07cd97d05fffd718028",
+      "bytes": 21566
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:39.648Z"
+}

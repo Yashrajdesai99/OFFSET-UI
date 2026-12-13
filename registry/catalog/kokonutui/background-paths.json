@@ -1,0 +1,32 @@
+{
+  "id": "kokonutui--background-paths",
+  "slug": "background-paths",
+  "name": "Background Paths",
+  "category": "Background Effects",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/background-paths.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/background-paths",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "Three.js",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Background Paths",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/background-paths/background-paths.tsx",
+      "targetPath": "components/kokonutui/background-paths.tsx",
+      "type": "registry:component",
+      "sha256": "b93e31522e996582b45d9bf8805e51623209b037c13e61c36282ae00f2b1c7e3",
+      "bytes": 11397
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:35.600Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "smoothui--power-off-slide",
+  "slug": "power-off-slide",
+  "name": "Power Off Slide",
+  "category": "UI Components",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @smoothui/power-off-slide",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "A PowerOffSlide component for SmoothUI.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/power-off-slide/index.tsx",
+      "targetPath": "components/smoothui/power-off-slide/index.tsx",
+      "type": "registry:ui",
+      "sha256": "53a5cf7184b1587af3088aaa3fd83ac2f937cc30160fb8fe70d0561f16a7d121",
+      "bytes": 3571
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:38.865Z"
+}

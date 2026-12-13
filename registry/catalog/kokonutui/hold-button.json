@@ -1,0 +1,36 @@
+{
+  "id": "kokonutui--hold-button",
+  "slug": "hold-button",
+  "name": "Hold Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/hold-button.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/hold-button",
+  "framework": "React",
+  "dependencies": [
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Hold Button",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/hold-button/hold-button.tsx",
+      "targetPath": "components/kokonutui/hold-button.tsx",
+      "type": "registry:component",
+      "sha256": "1ea07be4804361b4b84be43a66ff336ccfb10249352722f17d6aab943a3be571",
+      "bytes": 12330
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:05:53.242Z"
+}

@@ -1,0 +1,35 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "originkit--crystal-glow",
+  "slug": "crystal-glow",
+  "name": "Crystal Glow Sparkle CTA",
+  "category": "Buttons",
+  "sourceId": "originkit",
+  "sourceWebsite": "https://originkit.dev",
+  "author": "OriginKit",
+  "sourceUrl": "https://originkit.dev",
+  "distributionMethod": "manual-import",
+  "installCommand": "npx originkit add crystal-glow",
+  "framework": "React",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react, CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "Custom OriginKit (Authorized Local)",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/originkit/crystal-glow/crystal-glow.tsx",
+      "targetPath": "src/components/originkit/crystal-glow.tsx",
+      "type": "registry:component",
+      "sha256": "dc337befe9c2f63d6692f9c5f08e92d4caed5840f80edbeb9b52c712e856b25e",
+      "bytes": 5802
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Extruded 3D text CTA button with crystalline diagonal glare sweep and sparkle stars.",
+  "importedAt": "2026-12-11T06:28:40.418Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "smoothui--ai-citation",
+  "slug": "ai-citation",
+  "name": "Ai Citation",
+  "category": "Cards",
+  "sourceWebsite": "https://smoothui.dev",
+  "sourceSlug": "smoothui",
+  "author": "Eduardo Calvo <edu@smoothui.dev>",
+  "sourceUrl": "https://smoothui.dev/r/registry.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add https://smoothui.dev/r/ai-citation.json",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "motion/react",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Inline citation pill that opens an origin-aware source card, anchored to the pill it came from.",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/smoothui/ai-citation/index.tsx",
+      "targetPath": "components/smoothui/ai-citation/index.tsx",
+      "type": "registry:ui",
+      "sha256": "3ac11be371234d7add1d47dab430802dc494104a5cacb9bc2912be1c8a11197d",
+      "bytes": 5673
+    }
+  ],
+  "ingestedAt": "2026-12-11T05:07:07.723Z"
+}

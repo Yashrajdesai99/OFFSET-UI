@@ -1,0 +1,32 @@
+{
+  "id": "cult-ui--cosmic-button",
+  "slug": "cosmic-button",
+  "name": "Cosmic Button",
+  "category": "Buttons",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "cult-ui",
+  "sourceUrl": "https://www.cult-ui.com/r/cosmic-button.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @cult-ui/cosmic-button",
+  "framework": "React",
+  "dependencies": [],
+  "registryDependencies": [],
+  "animationLibrary": "CSS Animations",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Animated button/link with cosmic gradient border effect, renders as anchor or button",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/cosmic-button/cosmic-button.tsx",
+      "targetPath": "registry/default/ui/cosmic-button.tsx",
+      "type": "registry:ui",
+      "sha256": "a3b0a8ba0787f97def6a4a97f0a674e663a114aa2dbe6d78c5e9f2769240ce65",
+      "bytes": 4099
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:41.520Z"
+}

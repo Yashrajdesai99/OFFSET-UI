@@ -1,0 +1,35 @@
+{
+  "id": "cult-ui--gradient-heading",
+  "slug": "gradient-heading",
+  "name": "Gradient Heading",
+  "category": "Text Animations",
+  "sourceWebsite": "https://cult-ui.com",
+  "sourceSlug": "cult-ui",
+  "author": "cult-ui",
+  "sourceUrl": "https://www.cult-ui.com/r/gradient-heading.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @cult-ui/gradient-heading",
+  "framework": "React",
+  "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Needs Testing",
+  "description": "Heading component with gradient text effects and customizable styling",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/cult-ui/gradient-heading/gradient-heading.tsx",
+      "targetPath": "registry/default/ui/gradient-heading.tsx",
+      "type": "registry:ui",
+      "sha256": "59854e1929eef78748ed00806478c832cd00feb9bf55c7afa1d9283991848e25",
+      "bytes": 2528
+    }
+  ],
+  "ingestedAt": "2026-12-11T14:58:41.965Z"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "cult-ui",
+  "name": "Cult UI",
+  "website": "https://www.cult-ui.com",
+  "recordKind": "installable-component",
+  "distributionMethod": "shadcn-registry",
+  "registryUrl": "https://www.cult-ui.com/r/registry.json",
+  "githubRepo": "nolly-studio/cult-ui",
+  "authRequired": false,
+  "license": "MIT",
+  "redistributionAllowed": true,
+  "notes": "Verified MIT license on core components."
+}

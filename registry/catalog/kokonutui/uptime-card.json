@@ -1,0 +1,34 @@
+{
+  "id": "kokonutui--uptime-card",
+  "slug": "uptime-card",
+  "name": "Uptime Card",
+  "category": "Cards",
+  "sourceWebsite": "https://kokonutui.com",
+  "sourceSlug": "kokonutui",
+  "author": "@dorianbaffier",
+  "sourceUrl": "https://kokonutui.com/r/uptime-card.json",
+  "ingestionType": "shadcn-registry",
+  "installReference": "npx shadcn@latest add @kokonutui/uptime-card",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "licenseStatus": "permitted-mit",
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Uptime Card",
+  "originalFiles": [
+    {
+      "relativePath": "registry/original/kokonutui/uptime-card/uptime-card.tsx",
+      "targetPath": "components/kokonutui/uptime-card.tsx",
+      "type": "registry:component",
+      "sha256": "81480eb4cd8a92c8553205db4acdee86e93a2d018b263a0c356c9eeee9d4095c",
+      "bytes": 19321
+    }
+  ],
+  "ingestedAt": "2026-12-10T13:46:37.118Z"
+}

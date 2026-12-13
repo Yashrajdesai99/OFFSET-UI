@@ -1,0 +1,36 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "coss-ui--accordion",
+  "slug": "accordion",
+  "name": "Accordion",
+  "category": "UI Components",
+  "sourceId": "coss-ui",
+  "sourceWebsite": "https://coss.com/ui",
+  "author": "coss-ui",
+  "sourceUrl": "https://coss.com/ui/r/accordion.json",
+  "distributionMethod": "shadcn-registry",
+  "installCommand": "npx shadcn@latest add https://coss.com/ui/r/accordion.json",
+  "framework": "React",
+  "dependencies": [
+    "@base-ui/react",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/coss-ui/accordion/accordion.tsx",
+      "targetPath": "registry/default/ui/accordion.tsx",
+      "type": "registry:ui",
+      "sha256": "b975e2a75b37fb44bca277dd85bf0825e98c3531036ca8d1543f6f4556cf56a5",
+      "bytes": 2203
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Accordion imported verbatim from https://coss.com/ui.",
+  "importedAt": "2026-12-11T06:28:37.782Z"
+}

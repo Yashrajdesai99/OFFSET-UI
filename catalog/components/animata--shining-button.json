@@ -1,0 +1,35 @@
+{
+  "recordKind": "installable-component",
+  "bucket": "components",
+  "id": "animata--shining-button",
+  "slug": "shining-button",
+  "name": "Shining Button",
+  "category": "Buttons",
+  "sourceId": "animata",
+  "sourceWebsite": "https://animata.design",
+  "author": "codse",
+  "sourceUrl": "https://github.com/codse/animata/blob/main/animata/button/shining-button.tsx",
+  "distributionMethod": "github-repo",
+  "installCommand": "github:codse/animata/animata/button/shining-button.tsx",
+  "framework": "React",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "animationLibrary": "CSS / None",
+  "interactionDetails": "Preserved original component interactions and event handlers.",
+  "license": "MIT",
+  "originalFiles": [
+    {
+      "relativePath": "catalog/original/animata/shining-button/shining-button.tsx",
+      "targetPath": "animata/button/shining-button.tsx",
+      "type": "registry:component",
+      "sha256": "d68b5c5a826f53db5d7640ef6d9a681a7e76c9e9a683f031317f674e34b9f446",
+      "bytes": 834
+    }
+  ],
+  "previewAvailable": true,
+  "verificationStatus": "Verified",
+  "description": "Shining Button imported verbatim from https://animata.design.",
+  "importedAt": "2026-12-11T06:28:37.235Z"
+}
