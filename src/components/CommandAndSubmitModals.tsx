@@ -293,7 +293,7 @@ export function SubmitModal({
   const [compCat, setCompCat] = useState<Exclude<ComponentCategory, 'All'>>('AI chats')
   const [compDesc, setCompDesc] = useState('')
   const [compCode, setCompCode] = useState(
-    `export function CustomWidget() {\n  return <div className="rounded-[4px] border border-hairline p-4">Hello Tessera</div>\n}`
+    `export function CustomWidget() {\n  return <div className="rounded-[4px] border border-hairline p-4">Hello OFFSET UI</div>\n}`
   )
 
   if (!open) return null

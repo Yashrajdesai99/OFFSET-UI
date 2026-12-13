@@ -1212,7 +1212,7 @@ export function SectionInspoView() {
               </div>
 
               <div className="rounded-[4px] border border-hairline bg-surface p-3.5 text-xs">
-                <p className="font-mono text-[10px] uppercase tracking-wider text-[#0038FF] dark:text-[#75B8FF]">Tessera Spec</p>
+                <p className="font-mono text-[10px] uppercase tracking-wider text-[#0038FF] dark:text-[#75B8FF]">OFFSET UI Spec</p>
                 <p className="mt-1 font-semibold text-primary">{activeSpec.category}</p>
                 <p className="mt-0.5 text-[11px] text-muted">{activeSpec.provenanceLabel}</p>
               </div>

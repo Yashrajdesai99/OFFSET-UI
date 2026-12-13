@@ -19,6 +19,7 @@ import {
   VolumeX,
 } from 'lucide-react'
 import { OpticalMatrixStage } from './hero/OpticalMatrixStage'
+import { OffsetLogo } from './OffsetLogo'
 import { RealComponentPreviewEngine } from './preview/RealComponentPreviewEngine'
 import { CodeBlockViewer } from './unified/CodeBlockViewer'
 import { type AmbientSceneId } from '../lib/ambientScenes'
@@ -124,7 +125,7 @@ export function HomeView({
   const indexSectionRef = useRef<HTMLElement | null>(null)
 
   useEffect(() => {
-    document.title = 'Tessera — [ LIVING UI MATRIX ]'
+    document.title = 'OFFSET UI — [ LIVING UI MATRIX ]'
   }, [])
 
   const interactiveItems = useMemo(
@@ -770,7 +771,7 @@ export function HomeView({
       <footer className="border-t border-hairline bg-canvas px-4 py-6 sm:px-8">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 font-mono text-[10.5px] text-secondary">
           <div className="flex flex-wrap items-center gap-4">
-            <span className="font-semibold tracking-tight text-primary">Tessera</span>
+            <OffsetLogo size="sm" />
             <span className="text-muted">[ LIVING UI MATRIX ]</span>
             <span className="hidden sm:inline text-muted">·</span>
             <span className="text-muted">

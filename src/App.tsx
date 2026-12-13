@@ -11,6 +11,7 @@ import {
 } from './data/unifiedCatalog'
 import { AppRoute, CuratedResource, RegistryComponent } from './types/registry'
 import { Navbar } from './components/Navbar'
+import { OffsetLogo } from './components/OffsetLogo'
 import { HomeView } from './components/HomeView'
 import { UnifiedCatalogView } from './components/unified/UnifiedCatalogView'
 import { UnifiedDetailView, type PlaygroundTab } from './components/unified/UnifiedDetailView'
@@ -396,12 +397,7 @@ export function App() {
           <footer className="relative z-10 border-t border-hairline bg-canvas">
             <div className="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-4 px-4 py-8 font-mono text-[11px] text-muted sm:flex-row sm:items-center sm:px-6">
               <div className="flex flex-wrap items-center gap-3">
-                <span
-                  className="text-sm font-bold tracking-[-0.02em] text-primary"
-                  style={{ fontFamily: '"Encode Sans", sans-serif' }}
-                >
-                  Tessera
-                </span>
+                <OffsetLogo size="sm" />
                 <span>—</span>
                 <span>[ LIVING UI INSTRUMENT · {interactiveCount} LIVE SPECIMENS · 73 SOURCES ]</span>
               </div>

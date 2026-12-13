@@ -62,7 +62,7 @@ const TAILWIND_CSS_SNIPPET = `:root {
 const AGENT_WORKFLOW_SNIPPET = `1. Inspect registry/catalog/index.json and src/data/unifiedCatalog.ts before writing custom UI.
 2. Prefer exact existing MIT implementations over rewritten alternatives.
 3. Copy dependencies, TypeScript Props interfaces, and CSS keyframes without stripping motion.
-4. Preserve prefers-reduced-motion, responsive breakpoints, and Tessera Obsidian (#000000 / #0038FF) contrast.
+4. Preserve prefers-reduced-motion, responsive breakpoints, and OFFSET UI Obsidian (#000000 / #0038FF) contrast.
 5. Verify with npm run verify:catalog && npx vite build after integration.`
 
 export function DocsView({
@@ -89,10 +89,10 @@ export function DocsView({
           <BookOpen className="h-3.5 w-3.5" /> [ DOCUMENTATION · SYSTEM SPEC ]
         </span>
         <h1 className="font-display mt-3 text-3xl font-semibold tracking-tight text-primary sm:text-5xl">
-          Tessera Architecture &amp; Design System
+          OFFSET UI Architecture &amp; Design System
         </h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-secondary sm:text-base">
-          Tessera curates {componentCount} authentic UI specimens, {inspoCount} shader &amp; motion
+          OFFSET UI curates {componentCount} authentic UI specimens, {inspoCount} shader &amp; motion
           exhibitions, and {directoryCount} attributed design references inside a refractive
           obsidian optical workbench.
         </p>

@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Plus, Volume2, VolumeX } from 'luc
 import { AmbientWorldCanvas } from '../AmbientWorldCanvas'
 import { AMBIENT_SCENES, type AmbientSceneId } from '../../lib/ambientScenes'
 import { tesseraAudio } from '../../lib/audioSynth'
+import { OffsetLogo } from '../OffsetLogo'
 import type { UnifiedCategory, UnifiedResource } from '../../data/unifiedCatalog'
 import type { PlaygroundTab } from '../unified/UnifiedDetailView'
 import { AppRoute } from '../../types/registry'
@@ -212,7 +213,7 @@ export function OpticalMatrixStage({
 
   return (
     <section
-      aria-label="Tessera Optical Glass Specimen Matrix"
+      aria-label="OFFSET UI Optical Glass Specimen Matrix"
       className="relative w-full overflow-hidden bg-black text-[#F2F2F2]"
     >
       {/* Desktop 1344:756 optical instrumentation stage */}
@@ -234,10 +235,9 @@ export function OpticalMatrixStage({
           type="button"
           data-region="brand-wordmark"
           onClick={() => onNavigate('home')}
-          className="absolute left-[1.79%] top-[2.12%] flex h-[4.76%] items-center text-left font-bold tracking-[-0.025em] text-[#F2F2F2] transition hover:opacity-85 cursor-pointer"
-          style={{ fontFamily: '"Encode Sans", sans-serif', fontSize: '23px', lineHeight: 1 }}
+          className="absolute left-[1.79%] top-[2.12%] flex h-[4.76%] items-center text-left text-[#F2F2F2] transition hover:opacity-90 cursor-pointer"
         >
-          Tessera
+          <OffsetLogo size="lg" variant="hero" />
         </button>
 
         <div
@@ -622,7 +622,7 @@ export function OpticalMatrixStage({
           className="absolute right-[1.79%] md:right-auto md:left-[87.20%] md:w-[11.16%] bottom-3 md:bottom-auto md:top-[96.03%] flex md:h-[2.91%] items-center justify-end md:justify-center whitespace-nowrap font-mono text-[9.5px] font-normal tracking-[0.02em] text-[#8E9898] transition hover:text-white cursor-pointer"
           style={{ lineHeight: 1 }}
         >
-          [ @TESSERA / SKILLS ]
+          [ @OFFSETUI / SKILLS ]
         </button>
       </div>
     </section>

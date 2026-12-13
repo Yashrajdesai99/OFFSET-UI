@@ -16,6 +16,7 @@ import {
   X,
 } from 'lucide-react'
 import { AppRoute } from '../types/registry'
+import { OffsetLogo } from './OffsetLogo'
 import { cn } from '../lib/utils'
 
 interface NavbarProps {
@@ -70,22 +71,14 @@ export function Navbar({
   return (
     <header className="sticky top-0 z-40 border-b border-hairline bg-canvas/90 backdrop-blur-xl transition-colors duration-200">
       <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between gap-4 px-4 sm:px-6">
-        {/* Left: Tessera Lockup + Optical Nav */}
+        {/* Left: OFFSET UI Lockup + Optical Nav */}
         <div className="flex min-w-0 items-center gap-4 lg:gap-5">
           <button
             type="button"
             onClick={() => handleNav('home')}
-            className="flex shrink-0 flex-col whitespace-nowrap text-left transition hover:opacity-85 cursor-pointer"
+            className="flex shrink-0 flex-col whitespace-nowrap text-left transition hover:opacity-90 cursor-pointer"
           >
-            <span
-              className="whitespace-nowrap text-lg font-bold leading-none tracking-[-0.025em] text-primary"
-              style={{ fontFamily: '"Encode Sans", sans-serif' }}
-            >
-              Tessera
-            </span>
-            <span className="mt-1 whitespace-nowrap font-mono text-[9.5px] tracking-[0.15em] text-muted">
-              [ LIVING UI MATRIX ]
-            </span>
+            <OffsetLogo size="md" showSubtitle />
           </button>
 
           <span aria-hidden="true" className="hidden h-5 w-px shrink-0 bg-[var(--border-hairline)] lg:block" />
